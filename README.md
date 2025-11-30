@@ -1,0 +1,11 @@
+# Are We SHA-256 Yet?
+
+This repository collects the support status of SHA-256 object hashes in the Git ecosystem, which is set to become the default for repositories created in Git 3.0.
+
+# What is Git's SHA-256 Support?
+
+Git uses a model that links information in a DAG (Directed Acyclic Graph) structure using **hash functions** to efficiently and distributedly manage large data structures. In particular, hashes related to commit objects are called **commit hashes** and form the core of Git operations.
+
+Since Git's inception, SHA-1 has been used as this hash function. However, due to the declining collision resistance of SHA-1, efforts have been underway to enable changing the repository's hash function to SHA-256. In the upcoming **Git 3.0**, newly created repositories are [**expected to use SHA-256**](https://git-scm.com/docs/BreakingChanges) as the hash function. (Information as of November 2025)
+
+However, in reality, many existing ecosystems are likely dependent on the hash function being SHA-1. Therefore, this repository attempts to summarize the ecosystem's support status.
