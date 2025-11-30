@@ -11,17 +11,18 @@
 
 ### Category: `bindings`: Git Bindings
 
-- pygit2
-- rugged
-- git2-rs
-- NodeGit
-- GitPython
-- LibGit2Sharp
-- git2go
-- ObjectiveGit
+- ~pygit2~ done
+- ~rugged~ done
+- ~git2-rs~ done
+- ~NodeGit~ done
+- ~GitPython~ done
+- ~LibGit2Sharp~ done
+- ~git2go~ done
+- ~ObjectiveGit~ done
 
 ### Category: `frontends`: Standalone Git Frontends
 
+- Git (incl. git-gui and gitk)
 - GitKraken
 - SourceTree
 - Git Extensions
