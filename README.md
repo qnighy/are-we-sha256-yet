@@ -24,3 +24,16 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported or unknown|
 |[libgit](./categories/core/libgit.md)|B: 🟢 Appears to be supported|
 |[libgit2](./categories/core/libgit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+
+## Category: Git Bindings
+
+|Software|Status|
+|---|---|
+|[git2-rs](./categories/bindings/git2-rs.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[git2go](./categories/bindings/git2go.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[GitPython](./categories/bindings/gitpython.md)|A: ✅ Support has been officially declared|
+|[LibGit2Sharp](./categories/bindings/libgit2sharp.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[NodeGit](./categories/bindings/nodegit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[ObjectiveGit](./categories/bindings/objectivegit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[pygit2](./categories/bindings/pygit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[Rugged](./categories/bindings/rugged.md)|C: 🟡 Appears to be partially supported or feature-flagged|
