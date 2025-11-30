@@ -6,6 +6,13 @@ This file is a documentation file describing the contents and purpose of the rep
 
 This repository collects Git ecosystem statuses on SHA-256 object hashes, which is going to be the new default for repositories created in Git 3.0.
 
+## Estimated SHA-256 Support Status Legend
+
+- A: ✅ Support has been officially declared
+- B: 🟢 Appears to be supported
+- C: 🟡 Appears to be partially supported or feature-flagged
+- D: ❌ Appears to be unsupported or unknown
+
 ## Classification of Git-related software
 
 This repository is concerned about a broad range of software that potentially handles Git object hashes, especially commit hashes, in any way other than opaque strings.
