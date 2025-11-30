@@ -40,6 +40,25 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 
 # FAQ
 
+## How can we switch to SHA-256 repositories?
+
+As of Git 2.52.0, you can create a SHA-256 repository using `git init --object-format=sha256`. You can configure the default using [`init.defaultObjectFormat`](https://git-scm.com/docs/git-init?utm_source=chatgpt.com#Documentation/git-init.txt-initdefaultObjectFormat).
+
+For existing repositories, see [Migrating Git repos to SHA-256](Migrating Git repos to SHA-256 — Exa's Corner). It creates an entirely new repository, which is not compatible at the moment with the original SHA-1 repository at all.
+
+## Should I switch to SHA-256 repositories?
+
+I won't give a definitive recommendation here. However:
+
+- There is currently no working compatibility layer between SHA-1 and SHA-256 repositories, although [extensions.compatObjectFormat](https://git-scm.com/docs/git-config#Documentation/git-config.txt-compatObjectFormat) suggests that such a layer is under development.
+- Many Git-related tools and services may not yet support SHA-256 repositories, which could lead to workflow disruptions.
+- Git also [implements SHA-1 collision detection mechanisms](https://github.com/git/git/commit/e6b07da2780f349c29809bd75d3eca6ad3c35d19).
+- Nevertheless, Git 3.0 is expected to default to SHA-256 for new repositories.
+
+## Why does SHA-256 affect so many Git-related softwares?
+
+Mostly because SHA-256 hashes are longer than SHA-1 hashes, I suppose. Of course it's not the only reason: the core software must implement all the necessary changes to the format and the protocols, and additionally provide configuration points for repository initialization.
+
 ## Why is this repository hosted on GitLab?
 
 Because **GitHub does not support SHA-256 repositories yet**! This repository itself uses SHA-256 object hashes to dogfood the technology we're tracking. By hosting on GitLab (which supports SHA-256 repos), we can demonstrate that SHA-256 repositories work in practice and identify compatibility issues firsthand.
