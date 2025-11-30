@@ -22,19 +22,19 @@
 
 ### Category: `frontends`: Standalone Git Frontends
 
-- Git (incl. git-gui and gitk)
-- GitKraken
-- SourceTree
-- Git Extensions
-- GitAhead
-- TortoiseGit
-- Git Cola
-- SmartGit
-- Tower
-- Sublime Merge
-- Fork
-- LazyGit
-- Ungit
+- ~Git (incl. git-gui and gitk)~ done
+- ~GitKraken~ done
+- ~SourceTree~ done
+- ~Git Extensions~ done
+- ~GitAhead~ done
+- ~TortoiseGit~ done
+- ~Git Cola~ done
+- ~SmartGit~ done
+- ~Tower~ done
+- ~Sublime Merge~ done
+- ~Fork~ done
+- ~LazyGit~ done
+- ~Ungit~ done
 
 ### Category: `editors`: Editor Git Interfaces
 

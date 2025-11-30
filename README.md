@@ -38,6 +38,24 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[pygit2](./categories/bindings/pygit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[Rugged](./categories/bindings/rugged.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 
+## Category: Standalone Git Frontends
+
+|Software|Status|
+|---|---|
+|[Fork](./categories/frontends/fork.md)|D: ❌ Appears to be unsupported or unknown|
+|[Git (CLI)](./categories/frontends/git.md)|B: 🟢 Appears to be supported|
+|[Git Cola](./categories/frontends/git-cola.md)|D: ❌ Appears to be unsupported or unknown|
+|[Git Extensions](./categories/frontends/git-extensions.md)|D: ❌ Appears to be unsupported or unknown|
+|[GitAhead](./categories/frontends/gitahead.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[GitKraken](./categories/frontends/gitkraken.md)|D: ❌ Appears to be unsupported or unknown|
+|[LazyGit](./categories/frontends/lazygit.md)|D: ❌ Appears to be unsupported or unknown|
+|[SmartGit](./categories/frontends/smartgit.md)|D: ❌ Appears to be unsupported or unknown|
+|[SourceTree](./categories/frontends/sourcetree.md)|D: ❌ Appears to be unsupported or unknown|
+|[Sublime Merge](./categories/frontends/sublime-merge.md)|A: ✅ Support has been officially declared|
+|[TortoiseGit](./categories/frontends/tortoisegit.md)|D: ❌ Appears to be unsupported or unknown|
+|[Tower](./categories/frontends/tower.md)|D: ❌ Appears to be unsupported or unknown|
+|[Ungit](./categories/frontends/ungit.md)|D: ❌ Appears to be unsupported or unknown|
+
 # FAQ
 
 ## How can we switch to SHA-256 repositories?
