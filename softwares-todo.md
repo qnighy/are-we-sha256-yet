@@ -27,6 +27,13 @@
 - Git Extensions
 - GitAhead
 - TortoiseGit
+- Git Cola
+- SmartGit
+- Tower
+- Sublime Merge
+- Fork
+- LazyGit
+- Ungit
 
 ### Category: `editors`: Editor Git Interfaces
 
@@ -34,6 +41,11 @@
 - IntelliJ IDEA Git
 - Magit
 - vim-fugitive
+- Eclipse EGit
+- Android Studio Git
+- GitLens (VS Code)
+- Xcode Source Control
+- Atom GitHub package
 
 ### Category: `packaging`: Packaging/Dependency Management Softwares
 
@@ -41,12 +53,22 @@
 - Yarn
 - Cargo
 - Bundler
+- pnpm
+- Composer
+- pip
+- Poetry
+- Swift Package Manager
 
 ### Category: `local-tools`: Git-Aware Local Tools
 
 - lint-staged
 - Husky
 - pre-commit
+- Changesets
+- semantic-release
+- lefthook
+- gitlint
+- release-it
 
 ### Category: `hosting-softwares`: Git Hosting Softwares
 
@@ -54,6 +76,10 @@
 - Gogs
 - GitLab Community Edition
 - GitBucket
+- Pagure
+- RhodeCode
+- Kallithea
+- Phorge
 
 ### Category: `hosting-services`: Git Hosting Services
 
@@ -61,31 +87,55 @@
 - GitLab.com
 - Bitbucket Cloud
 - Azure DevOps Repos
+- AWS CodeCommit
+- SourceHut
+- Codeberg
+- Google Source Repositories
 
 ### Category: `ci`: CI/CD Services
 
 - GitHub Actions
 - GitLab CI/CD
 - CircleCI
+- Travis CI
+- Jenkins
+- Azure Pipelines
+- Buildkite
+- TeamCity
 
 ### Category: `package-registries`: Package Registries
 
 - npm Registry
 - Crates.io
+- Packagist
+- PyPI
+- RubyGems
+- NuGet
 
 ### Category: `git-aware-services`: Git-Aware Services
 
 - Dependabot
+- Renovate
+- Snyk
+- Mergify
+- SonarCloud
+- Codecov
 
 ### Category: `monitoring-management-softwares`: Other Monitoring/Management Softwares
 
 - Sentry
+- Rollbar
+- Datadog
+- New Relic
 
 ### Category: `vcs`: VCS Overlays
 
 - Jujutsu (Jj)
 - Game of Trees
+- Sapling
 
 ### Category: `others`: Others
 
 - Git LFS
+- git-annex
+- BFG Repo-Cleaner
