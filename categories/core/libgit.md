@@ -16,3 +16,5 @@
 ## Individual issues
 
 None at the moment.
+
+## Notes

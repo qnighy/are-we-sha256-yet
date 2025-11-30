@@ -16,3 +16,9 @@
 ## Individual issues
 
 None at the moment.
+
+## Notes
+
+Currently, libgit2 has experimental support for SHA-256 repositories behind a build-time feature flag (`EXPERIMENTAL_SHA256`). This feature is not enabled by default, and users need to explicitly enable it when building libgit2.
+
+libgit2 backs a broad range of Git-related software through bindings, such as pygit2 and NodeGit. See the `bindings` category for more details.
