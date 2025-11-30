@@ -7,7 +7,7 @@
 - **Homepage:** https://gitpython.readthedocs.io/
 - **Repository:** https://github.com/gitpython-developers/GitPython
 - **Issues:** https://github.com/gitpython-developers/GitPython/issues
-- **Estimated SHA-256 Support Status:** A: ✅ Support has been officially declared
+- **Estimated SHA-256 Support Status:** B: 🟢 Appears to be supported
 
 ## Summary issues and articles
 
@@ -19,4 +19,4 @@ None at the moment.
 
 ## Notes
 
-GitPython wraps the Git CLI and should support SHA-256 repositories as long as the underlying Git installation supports them. Since the official Git implementation has supported SHA-256 since version 2.29.0 (released in 2020), GitPython should work with SHA-256 repositories when using a sufficiently recent version of Git.
+GitPython wraps the Git CLI and inherits its SHA-256 support status. Since the official Git implementation appears to be supported (Status B), GitPython should work with SHA-256 repositories when using a sufficiently recent version of Git.

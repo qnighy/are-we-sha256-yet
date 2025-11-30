@@ -31,7 +31,7 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |---|---|
 |[git2-rs](./categories/bindings/git2-rs.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[git2go](./categories/bindings/git2go.md)|C: 🟡 Appears to be partially supported or feature-flagged|
-|[GitPython](./categories/bindings/gitpython.md)|A: ✅ Support has been officially declared|
+|[GitPython](./categories/bindings/gitpython.md)|B: 🟢 Appears to be supported|
 |[LibGit2Sharp](./categories/bindings/libgit2sharp.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[NodeGit](./categories/bindings/nodegit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[ObjectiveGit](./categories/bindings/objectivegit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
