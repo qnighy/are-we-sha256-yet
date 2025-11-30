@@ -91,6 +91,12 @@ This category includes software that hold reference to Git commit hashes for mon
 
 Example: Sentry, Rollbar.
 
+### Category: `vcs`: VCS Overlays
+
+This category includes version control systems suites that are built on top of Git storage and/or protocols. Git itself is of course excluded. There are no categories for ecosystems within each such VCS overlays; they are all described briefly in each VCS overlay's entry.
+
+Example: Jj, Game of Trees.
+
 ### Category: `others`: Others
 
 This category includes software that do not fit into the above categories, but involve Git object hashes in some way. We may create new categories as needed.
