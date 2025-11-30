@@ -6,6 +6,10 @@ This file is a documentation file describing the contents and purpose of the rep
 
 This repository collects Git ecosystem statuses on SHA-256 object hashes, which is going to be the new default for repositories created in Git 3.0.
 
+## Scopes
+
+Although related to SHA-256 issues, SHA-1 collision detection is out of scope for this repository.
+
 ## Project Structure
 
 This repository is organized as follows:

@@ -2,12 +2,12 @@
 
 - ~Git (official implementation)~ done
 - ~libgit2~ done
-- JGit
-- go-git
-- Dulwich
-- isomorphic-git
-- gitoxide
-- git9
+- ~JGit~ done
+- ~go-git~ done
+- ~Dulwich~ done
+- ~isomorphic-git~ done
+- ~gitoxide~ done
+- ~git9~ done
 
 ### Category: `bindings`: Git Bindings
 

@@ -16,5 +16,11 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 
 |Software|Status|
 |---|---|
+|[Dulwich](./categories/core/dulwich.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[git9](./categories/core/git9.md)|D: ❌ Appears to be unsupported or unknown|
+|[gitoxide](./categories/core/gitoxide.md)|D: ❌ Appears to be unsupported or unknown|
+|[go-git](./categories/core/go-git.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[isomorphic-git](./categories/core/isomorphic-git.md)|D: ❌ Appears to be unsupported or unknown|
+|[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported or unknown|
 |[libgit](./categories/core/libgit.md)|B: 🟢 Appears to be supported|
 |[libgit2](./categories/core/libgit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
