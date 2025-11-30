@@ -1,10 +1,105 @@
 # AGENTS.md
- 
+
 This file is a documentation file describing the contents and purpose of the repository, along with instructions for LLM-based agents to interact with it.
 
 ## Repository Summary
 
 This repository collects Git ecosystem statuses on SHA-256 object hashes, which is going to be the new default for repositories created in Git 3.0.
+
+## Project Structure
+
+This repository is organized as follows:
+
+- **`AGENTS.md`**: This file, containing documentation and instructions for LLM-based agents
+- **`README.md`**: Main project documentation and overview
+- **`softwares-todo.md`**: Master list of software to evaluate, organized by category
+- **`categories/`**: Directory containing detailed documentation for software by category
+  - **`core/`**: Core Git implementations
+    - `libgit.md`: Documentation for the official Git implementation
+    - `libgit2.md`: Documentation for libgit2 library
+  - (Additional category directories will be created as software entries are documented)
+- **`.github/`**: GitHub-specific configuration
+  - `copilot-instructions.md`: Instructions for GitHub Copilot integration
+
+### Documentation Structure
+
+Each software entry should be documented in a markdown file within the appropriate category directory. The file should contain:
+- Support status assessment (A/B/C/D rating)
+- Evidence and references supporting the assessment
+- Version information where applicable
+- Notes on implementation details or limitations
+
+The `softwares-todo.md` file serves as a master checklist, with completed items marked with strikethrough (~) when they have been properly documented in the `categories/` directory.
+
+## Documentation Update Instructions
+
+When adding or updating software documentation in this repository, follow these steps:
+
+### 1. Update the Software Entry
+
+1. **Create or update the documentation file**:
+   - Navigate to the appropriate category directory under `categories/`
+   - Create the directory if it doesn't exist (e.g., `categories/bindings/`)
+   - Create or update the markdown file for the software (e.g., `categories/core/jgit.md`)
+
+2. **Structure the documentation file**:
+   ```markdown
+   # Software Name
+
+   ## Support Status: [A/B/C/D]
+
+   Brief summary of the support status.
+
+   ## Evidence
+
+   - Link to official documentation, release notes, or source code
+   - Version information where support was added/confirmed
+   - Any relevant test results or verification steps
+
+   ## Implementation Details
+
+   - Technical details about how SHA-256 is supported
+   - Any limitations or caveats
+   - Configuration requirements if applicable
+
+   ## Notes
+
+   - Additional context or considerations
+   - Known issues or workarounds
+   ```
+
+3. **Mark as completed in softwares-todo.md**:
+   - Add strikethrough (~) around the software name to indicate completion
+   - Example: `~JGit~ done`
+
+### 2. Reflect the Changes in README.md
+
+1. **Add the software to the appropriate category table**:
+   - Find the corresponding category section (e.g., "## Category: Core Git Implementations")
+   - Add a new row to the table with the software name, link to documentation, and status
+   - Format: `|[Software Name](./categories/category/filename.md)|Status: Emoji Description|`
+
+2. **Create new category sections if needed**:
+   - If this is the first software documented in a category, create a new section:
+   ```markdown
+   ## Category: Category Name
+
+   |Software|Status|
+   |---|---|
+   |[Software Name](./categories/category/filename.md)|Status: Emoji Description|
+   ```
+
+3. **Maintain alphabetical order**:
+   - Keep software entries within each category sorted alphabetically
+   - Keep category sections in the order defined in this AGENTS.md file
+
+### Example Workflow
+
+For adding JGit documentation:
+
+1. Create `categories/core/jgit.md` with proper documentation
+2. Update `softwares-todo.md`: change `JGit` to `~JGit~ done`
+3. Update `README.md`: add `|[JGit](./categories/core/jgit.md)|A: ✅ Support has been officially declared|` to the Core Git Implementations table
 
 ## Estimated SHA-256 Support Status Legend
 
