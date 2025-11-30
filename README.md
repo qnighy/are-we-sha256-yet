@@ -37,3 +37,9 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[ObjectiveGit](./categories/bindings/objectivegit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[pygit2](./categories/bindings/pygit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[Rugged](./categories/bindings/rugged.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+
+# FAQ
+
+## Why is this repository hosted on GitLab?
+
+Because **GitHub does not support SHA-256 repositories yet**! This repository itself uses SHA-256 object hashes to dogfood the technology we're tracking. By hosting on GitLab (which supports SHA-256 repos), we can demonstrate that SHA-256 repositories work in practice and identify compatibility issues firsthand.
