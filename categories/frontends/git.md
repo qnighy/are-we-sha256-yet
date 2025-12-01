@@ -6,7 +6,7 @@
 - **Homepage:** https://git-scm.com/
 - **Repository:** https://github.com/git/git
 - **Issues:** https://github.com/git/git/issues
-- **Estimated SHA-256 Support Status:** B: 🟢 Appears to be supported
+- **Estimated SHA-256 Support Status:** A: ✅ Support has been officially declared
 
 ## Summary issues and articles
 

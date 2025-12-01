@@ -22,7 +22,7 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[go-git](./categories/core/go-git.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[isomorphic-git](./categories/core/isomorphic-git.md)|D: ❌ Appears to be unsupported or unknown|
 |[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported or unknown|
-|[libgit](./categories/core/libgit.md)|B: 🟢 Appears to be supported|
+|[libgit](./categories/core/libgit.md)|A: ✅ Support has been officially declared|
 |[libgit2](./categories/core/libgit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 
 ## Category: Git Bindings
@@ -43,7 +43,7 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |Software|Status|
 |---|---|
 |[Fork](./categories/frontends/fork.md)|D: ❌ Appears to be unsupported or unknown|
-|[Git (CLI)](./categories/frontends/git.md)|B: 🟢 Appears to be supported|
+|[Git (CLI)](./categories/frontends/git.md)|A: ✅ Support has been officially declared|
 |[Git Cola](./categories/frontends/git-cola.md)|D: ❌ Appears to be unsupported or unknown|
 |[Git Extensions](./categories/frontends/git-extensions.md)|D: ❌ Appears to be unsupported or unknown|
 |[GitAhead](./categories/frontends/gitahead.md)|C: 🟡 Appears to be partially supported or feature-flagged|
