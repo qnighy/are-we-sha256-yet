@@ -38,15 +38,15 @@
 
 ### Category: `editors`: Editor Git Interfaces
 
-- VS Code Git integration
-- IntelliJ IDEA Git
-- Magit
-- vim-fugitive
-- Eclipse EGit
-- Android Studio Git
-- GitLens (VS Code)
-- Xcode Source Control
-- Atom GitHub package
+- ~VS Code Git integration~ done
+- ~IntelliJ IDEA Git~ done
+- ~Magit~ done
+- ~vim-fugitive~ done
+- ~Eclipse EGit~ done
+- ~Android Studio Git~ done
+- ~GitLens (VS Code)~ done
+- ~Xcode Source Control~ done
+- ~Atom GitHub package~ done
 
 ### Category: `packaging`: Packaging/Dependency Management Softwares
 

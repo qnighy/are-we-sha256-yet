@@ -56,6 +56,20 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[Tower](./categories/frontends/tower.md)|D: ❌ Appears to be unsupported|
 |[Ungit](./categories/frontends/ungit.md)|U: 🔍 Unknown status|
 
+## Category: Editor Git Interfaces
+
+|Software|Status|
+|---|---|
+|[Android Studio Git](./categories/editors/android-studio.md)|U: 🔍 Unknown status|
+|[Atom GitHub package](./categories/editors/atom.md)|U: 🔍 Unknown status|
+|[Eclipse EGit](./categories/editors/egit.md)|D: ❌ Appears to be unsupported|
+|[GitLens](./categories/editors/gitlens.md)|U: 🔍 Unknown status|
+|[IntelliJ IDEA Git](./categories/editors/intellij.md)|U: 🔍 Unknown status|
+|[Magit](./categories/editors/magit.md)|U: 🔍 Unknown status|
+|[vim-fugitive](./categories/editors/vim-fugitive.md)|U: 🔍 Unknown status|
+|[VS Code Git integration](./categories/editors/vscode.md)|D: ❌ Appears to be unsupported|
+|[Xcode Source Control](./categories/editors/xcode.md)|U: 🔍 Unknown status|
+
 # FAQ
 
 ## How can we switch to SHA-256 repositories?
