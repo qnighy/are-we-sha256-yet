@@ -5,7 +5,7 @@
 - **Homepage:** https://github.com/jesseduffield/lazygit
 - **Repository:** https://github.com/jesseduffield/lazygit
 - **Issues:** https://github.com/jesseduffield/lazygit/issues
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** U: 🔍 Unknown status
 
 ## Summary issues and articles
 

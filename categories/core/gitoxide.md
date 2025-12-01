@@ -6,7 +6,7 @@
 - **Homepage:** https://github.com/GitoxideLabs/gitoxide
 - **Repository:** https://github.com/GitoxideLabs/gitoxide
 - **Issues:** https://github.com/GitoxideLabs/gitoxide/issues
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported
 
 ## Summary issues and articles
 

@@ -3,7 +3,7 @@
 - **Name:** Fork
 - **Description:** Fast and friendly Git client for Mac and Windows
 - **Homepage:** https://git-fork.com/
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported
 
 ## Summary issues and articles
 

@@ -6,7 +6,7 @@
 - **Homepage:** https://9p.io/sources/contrib/ori/git9.tgz (Plan 9 sources)
 - **Repository:** N/A (distributed via Plan 9 sources)
 - **Issues:** N/A
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported
 
 ## Summary issues and articles
 

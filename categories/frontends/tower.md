@@ -3,7 +3,7 @@
 - **Name:** Tower
 - **Description:** Git client for Mac and Windows
 - **Homepage:** https://www.git-tower.com/
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported
 
 ## Summary issues and articles
 

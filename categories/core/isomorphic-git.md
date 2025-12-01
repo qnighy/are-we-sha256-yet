@@ -6,7 +6,7 @@
 - **Homepage:** https://isomorphic-git.org/
 - **Repository:** https://github.com/isomorphic-git/isomorphic-git
 - **Issues:** https://github.com/isomorphic-git/isomorphic-git/issues
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** U: 🔍 Unknown status
 
 ## Summary issues and articles
 

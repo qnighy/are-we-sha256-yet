@@ -17,11 +17,11 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |Software|Status|
 |---|---|
 |[Dulwich](./categories/core/dulwich.md)|C: 🟡 Appears to be partially supported or feature-flagged|
-|[git9](./categories/core/git9.md)|D: ❌ Appears to be unsupported or unknown|
-|[gitoxide](./categories/core/gitoxide.md)|D: ❌ Appears to be unsupported or unknown|
+|[git9](./categories/core/git9.md)|D: ❌ Appears to be unsupported|
+|[gitoxide](./categories/core/gitoxide.md)|D: ❌ Appears to be unsupported|
 |[go-git](./categories/core/go-git.md)|C: 🟡 Appears to be partially supported or feature-flagged|
-|[isomorphic-git](./categories/core/isomorphic-git.md)|D: ❌ Appears to be unsupported or unknown|
-|[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported or unknown|
+|[isomorphic-git](./categories/core/isomorphic-git.md)|U: 🔍 Unknown status|
+|[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported|
 |[libgit](./categories/core/libgit.md)|A: ✅ Support has been officially declared|
 |[libgit2](./categories/core/libgit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 
@@ -42,19 +42,19 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 
 |Software|Status|
 |---|---|
-|[Fork](./categories/frontends/fork.md)|D: ❌ Appears to be unsupported or unknown|
+|[Fork](./categories/frontends/fork.md)|D: ❌ Appears to be unsupported|
 |[Git (CLI)](./categories/frontends/git.md)|A: ✅ Support has been officially declared|
-|[Git Cola](./categories/frontends/git-cola.md)|D: ❌ Appears to be unsupported or unknown|
-|[Git Extensions](./categories/frontends/git-extensions.md)|D: ❌ Appears to be unsupported or unknown|
+|[Git Cola](./categories/frontends/git-cola.md)|U: 🔍 Unknown status|
+|[Git Extensions](./categories/frontends/git-extensions.md)|U: 🔍 Unknown status|
 |[GitAhead](./categories/frontends/gitahead.md)|C: 🟡 Appears to be partially supported or feature-flagged|
-|[GitKraken](./categories/frontends/gitkraken.md)|D: ❌ Appears to be unsupported or unknown|
-|[LazyGit](./categories/frontends/lazygit.md)|D: ❌ Appears to be unsupported or unknown|
-|[SmartGit](./categories/frontends/smartgit.md)|D: ❌ Appears to be unsupported or unknown|
-|[SourceTree](./categories/frontends/sourcetree.md)|D: ❌ Appears to be unsupported or unknown|
+|[GitKraken](./categories/frontends/gitkraken.md)|U: 🔍 Unknown status|
+|[LazyGit](./categories/frontends/lazygit.md)|U: 🔍 Unknown status|
+|[SmartGit](./categories/frontends/smartgit.md)|D: ❌ Appears to be unsupported|
+|[SourceTree](./categories/frontends/sourcetree.md)|D: ❌ Appears to be unsupported|
 |[Sublime Merge](./categories/frontends/sublime-merge.md)|A: ✅ Support has been officially declared|
-|[TortoiseGit](./categories/frontends/tortoisegit.md)|D: ❌ Appears to be unsupported or unknown|
-|[Tower](./categories/frontends/tower.md)|D: ❌ Appears to be unsupported or unknown|
-|[Ungit](./categories/frontends/ungit.md)|D: ❌ Appears to be unsupported or unknown|
+|[TortoiseGit](./categories/frontends/tortoisegit.md)|U: 🔍 Unknown status|
+|[Tower](./categories/frontends/tower.md)|D: ❌ Appears to be unsupported|
+|[Ungit](./categories/frontends/ungit.md)|U: 🔍 Unknown status|
 
 # FAQ
 

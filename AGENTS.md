@@ -50,7 +50,7 @@ When adding or updating software documentation in this repository, follow these 
    ```markdown
    # Software Name
 
-   ## Support Status: [A/B/C/D]
+   ## Support Status: [A/B/C/D/U]
 
    Brief summary of the support status.
 
@@ -103,14 +103,15 @@ For adding JGit documentation:
 
 1. Create `categories/core/jgit.md` with proper documentation
 2. Update `softwares-todo.md`: change `JGit` to `~JGit~ done`
-3. Update `README.md`: add `|[JGit](./categories/core/jgit.md)|A: ✅ Support has been officially declared|` to the Core Git Implementations table
+3. Update `README.md`: add `|[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported|` to the Core Git Implementations table
 
 ## Estimated SHA-256 Support Status Legend
 
 - A: ✅ Support has been officially declared
 - B: 🟢 Appears to be supported
 - C: 🟡 Appears to be partially supported or feature-flagged
-- D: ❌ Appears to be unsupported or unknown
+- D: ❌ Appears to be unsupported
+- U: 🔍 Unknown status
 
 ## Classification of Git-related software
 

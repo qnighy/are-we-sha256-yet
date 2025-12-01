@@ -3,7 +3,7 @@
 - **Name:** GitKraken
 - **Description:** Cross-platform Git GUI client
 - **Homepage:** https://www.gitkraken.com/
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** U: 🔍 Unknown status
 
 ## Summary issues and articles
 

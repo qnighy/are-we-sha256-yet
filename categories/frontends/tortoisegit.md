@@ -5,7 +5,7 @@
 - **Homepage:** https://tortoisegit.org/
 - **Repository:** https://gitlab.com/tortoisegit/tortoisegit
 - **Issues:** https://gitlab.com/tortoisegit/tortoisegit/-/issues
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** U: 🔍 Unknown status
 
 ## Summary issues and articles
 

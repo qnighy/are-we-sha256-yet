@@ -3,7 +3,7 @@
 - **Name:** SmartGit
 - **Description:** Git client for Windows, Mac and Linux
 - **Homepage:** https://www.syntevo.com/smartgit/
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported
 
 ## Summary issues and articles
 

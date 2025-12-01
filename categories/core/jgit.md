@@ -6,7 +6,7 @@
 - **Homepage:** https://eclipse.dev/jgit/
 - **Repository:** https://github.com/eclipse-jgit/jgit
 - **Issues:** https://github.com/eclipse-jgit/jgit/issues
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported
 
 ## Summary issues and articles
 

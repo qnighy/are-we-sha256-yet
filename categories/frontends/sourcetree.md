@@ -3,7 +3,7 @@
 - **Name:** SourceTree
 - **Description:** Free Git GUI for Windows and Mac by Atlassian
 - **Homepage:** https://www.sourcetreeapp.com/
-- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported or unknown
+- **Estimated SHA-256 Support Status:** D: ❌ Appears to be unsupported
 
 ## Summary issues and articles
 
