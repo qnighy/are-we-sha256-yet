@@ -39,7 +39,22 @@ The `softwares-todo.md` file serves as a master checklist, with completed items 
 
 When adding or updating software documentation in this repository, follow these steps:
 
-### 1. Update the Software Entry
+### 1. Research the Software
+
+1. **Search for evidence of SHA-256 support or issues**:
+   - Check official documentation, release notes, and changelogs
+   - Search the project's issue tracker or bug database for SHA-256 related issues
+   - Look for community forums, discussion boards, or support channels where users report problems
+   - Search for terms like "SHA-256", "SHA256", "sha256", "object format", "hash function", etc.
+   - Pay special attention to open issues reporting bugs or missing features related to SHA-256
+
+2. **Evaluate the evidence**:
+   - Official declarations of support are strongest evidence (A or B rating)
+   - Open issues with specific bugs indicate partial or no support (C or D rating)
+   - Lack of any discussion may indicate unknown status (U rating)
+   - Consider the implementation details (e.g., dependencies on libraries with known support status)
+
+### 2. Update the Software Entry
 
 1. **Create or update the documentation file**:
    - Navigate to the appropriate category directory under `categories/`
@@ -76,7 +91,7 @@ When adding or updating software documentation in this repository, follow these 
    - Add strikethrough (~) around the software name to indicate completion
    - Example: `~JGit~ done`
 
-### 2. Reflect the Changes in README.md
+### 3. Reflect the Changes in README.md
 
 1. **Add the software to the appropriate category table**:
    - Find the corresponding category section (e.g., "## Category: Core Git Implementations")
@@ -101,8 +116,13 @@ When adding or updating software documentation in this repository, follow these 
 
 For adding JGit documentation:
 
-1. Create `categories/core/jgit.md` with proper documentation
-2. Update `softwares-todo.md`: change `JGit` to `~JGit~ done`
+1. Research JGit for SHA-256 support:
+   - Search GitHub issues: https://github.com/eclipse-jgit/jgit/issues
+   - Search for "SHA-256" or "SHA256" in issue tracker
+   - Check official documentation and release notes
+   - Review any reported bugs or feature requests
+2. Create `categories/core/jgit.md` with proper documentation including links to relevant issues
+3. Update `softwares-todo.md`: change `JGit` to `~JGit~ done`
 3. Update `README.md`: add `|[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported|` to the Core Git Implementations table
 
 ## Estimated SHA-256 Support Status Legend
