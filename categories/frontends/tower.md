@@ -15,4 +15,4 @@ None at the moment.
 
 ## Notes
 
-Tower does not explicitly document support for SHA-256 object format in its UI or help documentation. While Tower relies on the underlying Git installation for repository management, pushing/pulling SHA-256 repositories to most remote hosting services (like GitHub) will fail due to lack of remote support.
+Tower ships with its own bundled version of Git and uses this internally by default, rather than using libgit2 or relying solely on system Git. According to the [official Tower help documentation](https://www.git-tower.com/help/videos/learning-git-with-tower/installing-configuring-git), Tower comes with its own embedded Git executable for both macOS and Windows. This means Tower's SHA-256 support should match the bundled Git version's capabilities. However, Tower does not explicitly document support for SHA-256 object format, and pushing/pulling SHA-256 repositories to most remote hosting services will fail due to lack of remote support.

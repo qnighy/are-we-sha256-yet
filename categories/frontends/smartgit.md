@@ -15,4 +15,4 @@ None found at the moment.
 
 ## Notes
 
-SmartGit uses JGit, which currently does not support SHA-256. The userecho forum topic indicates this is being tracked.
+SmartGit does not explicitly document support for SHA-256 repositories. The userecho forum topic indicates SHA-256 support is being tracked.
