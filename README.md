@@ -97,6 +97,32 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[release-it](./categories/local-tools/release-it.md)|U: 🔍 Unknown status|
 |[semantic-release](./categories/local-tools/semantic-release.md)|U: 🔍 Unknown status|
 
+## Category: Git Hosting Softwares
+
+|Software|Status|
+|---|---|
+|[Gitea](./categories/hosting-softwares/gitea.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[GitBucket](./categories/hosting-softwares/gitbucket.md)|U: 🔍 Unknown status|
+|[GitLab Community Edition](./categories/hosting-softwares/gitlab-ce.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[Gogs](./categories/hosting-softwares/gogs.md)|U: 🔍 Unknown status|
+|[Kallithea](./categories/hosting-softwares/kallithea.md)|U: 🔍 Unknown status|
+|[Pagure](./categories/hosting-softwares/pagure.md)|U: 🔍 Unknown status|
+|[Phorge](./categories/hosting-softwares/phorge.md)|U: 🔍 Unknown status|
+|[RhodeCode](./categories/hosting-softwares/rhodecode.md)|U: 🔍 Unknown status|
+
+## Category: Git Hosting Services
+
+|Software|Status|
+|---|---|
+|[AWS CodeCommit](./categories/hosting-services/aws-codecommit.md)|U: 🔍 Unknown status|
+|[Azure DevOps Repos](./categories/hosting-services/azure-devops-repos.md)|U: 🔍 Unknown status|
+|[Bitbucket Cloud](./categories/hosting-services/bitbucket-cloud.md)|U: 🔍 Unknown status|
+|[Codeberg](./categories/hosting-services/codeberg.md)|U: 🔍 Unknown status|
+|[GitHub](./categories/hosting-services/github.md)|D: ❌ Appears to be unsupported|
+|[GitLab.com](./categories/hosting-services/gitlab-com.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[Google Source Repositories](./categories/hosting-services/google-source-repositories.md)|U: 🔍 Unknown status|
+|[SourceHut](./categories/hosting-services/sourcehut.md)|U: 🔍 Unknown status|
+
 # FAQ
 
 ## How can we switch to SHA-256 repositories?

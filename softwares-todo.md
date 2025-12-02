@@ -73,25 +73,25 @@
 
 ### Category: `hosting-softwares`: Git Hosting Softwares
 
-- Gitea
-- Gogs
-- GitLab Community Edition
-- GitBucket
-- Pagure
-- RhodeCode
-- Kallithea
-- Phorge
+- ~Gitea~ done
+- ~Gogs~ done
+- ~GitLab Community Edition~ done
+- ~GitBucket~ done
+- ~Pagure~ done
+- ~RhodeCode~ done
+- ~Kallithea~ done
+- ~Phorge~ done
 
 ### Category: `hosting-services`: Git Hosting Services
 
-- GitHub
-- GitLab.com
-- Bitbucket Cloud
-- Azure DevOps Repos
-- AWS CodeCommit
-- SourceHut
-- Codeberg
-- Google Source Repositories
+- ~GitHub~ done
+- ~GitLab.com~ done
+- ~Bitbucket Cloud~ done
+- ~Azure DevOps Repos~ done
+- ~AWS CodeCommit~ done
+- ~SourceHut~ done
+- ~Codeberg~ done
+- ~Google Source Repositories~ done
 
 ### Category: `ci`: CI/CD Services
 
