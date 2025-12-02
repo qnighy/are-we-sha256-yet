@@ -14,6 +14,7 @@ This repository collects Git ecosystem statuses on SHA-256 object hashes, which 
 - Create citations from patterns or memory without verification
 - Rate software as B (supported) or A (officially supported) without explicit, verified evidence
 - Use truncated or partial commit hashes
+- Put manual testing results, our own summaries, or internal findings in "Summary issues and articles" section
 
 **ALWAYS**:
 - Use tools (curl, gh, grep, GitHub API) to verify all evidence before citing
@@ -22,6 +23,7 @@ This repository collects Git ecosystem statuses on SHA-256 object hashes, which 
 - Test all URLs and links before including them in documentation
 - Verify commit SHAs exist via GitHub API before citing them
 - Show your verification process when documenting
+- Put manual testing results ONLY in "Manual testing" section, never in "Summary issues and articles"
 
 ## Scopes
 
@@ -119,10 +121,25 @@ When adding or updating software documentation in this repository, follow these 
 
    ## Summary issues and articles
 
-   - Link to official documentation, release notes, or source code
-   - For issues: Include issue number, title, URL, and brief description
-   - State "No specific SHA-256 issues or documentation found" if no evidence exists
-   - **ONLY include verified, real citations**
+   **PURPOSE**: This section is EXCLUSIVELY for links to external resources (GitHub issues, pull requests, 
+   official documentation, blog posts, mailing list threads, etc.) that discuss SHA-256 support.
+   
+   **WHAT TO INCLUDE**:
+   - Links to GitHub issues/PRs with issue numbers, titles, and URLs
+   - Links to official documentation or release notes mentioning SHA-256
+   - Links to external blog posts, mailing lists, or forum discussions
+   - Links to specific commits or source code files on GitHub/GitLab
+   - Brief description of what each link contains
+   
+   **WHAT NOT TO INCLUDE**:
+   - ❌ Manual testing results (goes in "Manual testing" section)
+   - ❌ Our own analysis or conclusions (goes in "Notes" section)
+   - ❌ Summary statements like "appears to work" or "testing confirmed" (goes in "Notes")
+   - ❌ Any content that isn't a citation to an external resource
+   
+   **IF NO EXTERNAL RESOURCES EXIST**:
+   - State exactly: "No specific SHA-256 issues or documentation found."
+   - Do NOT put any other content in this section
 
    ## Implementation Details
 
@@ -137,6 +154,51 @@ When adding or updating software documentation in this repository, follow these 
    - Known issues or workarounds
    - Explanation of why status is uncertain (for U ratings)
    - Links to source code showing implementation details
+   - Summary of manual testing findings (if applicable)
+   
+   ## Manual testing
+   
+   **PURPOSE**: Document hands-on testing of the software with SHA-256 Git repositories.
+   
+   - Include specific version numbers tested (e.g., "npm 11.6.1")
+   - Describe the test scenario (e.g., "Installing package from SHA-256 Git repository")
+   - Document the outcome: success or failure
+   - Include exact error messages if the test failed
+   - Note any relevant details (e.g., "package-lock.json contained full SHA-256 hash")
+   - If no manual testing was performed, omit this section entirely
+
+### Example: Correct vs Incorrect Documentation
+
+**❌ INCORRECT - DO NOT DO THIS**:
+```markdown
+## Summary issues and articles
+
+Manual testing confirmed that npm successfully works with SHA-256 repositories.
+```
+
+**✅ CORRECT - DO THIS INSTEAD**:
+```markdown
+## Summary issues and articles
+
+No specific SHA-256 issues or documentation found.
+
+## Notes
+
+Based on manual testing, npm CLI properly handles SHA-256 Git repositories.
+
+## Manual testing
+
+Manual testing showed that npm 11.6.1 was able to install a package from a SHA-256 Git repository without errors.
+```
+
+**✅ ALSO CORRECT - When external resources exist**:
+```markdown
+## Summary issues and articles
+
+- Issue #12345: [Add support for SHA-256 repositories](https://github.com/example/repo/issues/12345) - Closed as completed, SHA-256 support was added in v2.0.0
+- PR #23456: [Implement SHA-256 object format](https://github.com/example/repo/pull/23456) - Merged, added full SHA-256 support
+- [Official documentation on SHA-256](https://example.com/docs/sha256) - Documents SHA-256 configuration options
+```
    ```
 
 3. **Mark as completed in softwares-todo.md**:

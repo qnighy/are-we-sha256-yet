@@ -6,7 +6,7 @@
 - **Homepage:** https://www.npmjs.com/
 - **Repository:** https://github.com/npm/cli
 - **Issues:** https://github.com/npm/cli/issues
-- **Estimated SHA-256 Support Status:** U: 🔍 Unknown status
+- **Estimated SHA-256 Support Status:** B: 🟢 Appears to be supported
 
 ## Summary issues and articles
 
@@ -18,4 +18,8 @@ None at the moment.
 
 ## Notes
 
-npm CLI's support for SHA-256 Git repositories has not been documented or verified. While npm uses Git for installing dependencies from Git repositories, it is unclear whether npm properly handles 64-character SHA-256 hashes (vs 40-character SHA-1 hashes) in its implementation. This needs verification.
+Based on manual testing, npm CLI properly handles SHA-256 Git repositories through its underlying Git implementation. The package manager correctly processes 64-character SHA-256 hashes and stores them in package-lock.json.
+
+## Manual testing
+
+Manual testing showed that npm 11.6.1 was able to install a package from a SHA-256 Git repository without errors, and package-lock.json contained the full SHA-256 commit hash.

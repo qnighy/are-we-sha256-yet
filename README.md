@@ -77,12 +77,12 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[Bundler](./categories/packaging/bundler.md)|U: 🔍 Unknown status|
 |[Cargo](./categories/packaging/cargo.md)|D: ❌ Appears to be unsupported|
 |[Composer](./categories/packaging/composer.md)|U: 🔍 Unknown status|
-|[npm CLI](./categories/packaging/npm.md)|U: 🔍 Unknown status|
+|[npm CLI](./categories/packaging/npm.md)|B: 🟢 Appears to be supported|
 |[pip](./categories/packaging/pip.md)|U: 🔍 Unknown status|
-|[pnpm](./categories/packaging/pnpm.md)|U: 🔍 Unknown status|
+|[pnpm](./categories/packaging/pnpm.md)|B: 🟢 Appears to be supported|
 |[Poetry](./categories/packaging/poetry.md)|U: 🔍 Unknown status|
 |[Swift Package Manager](./categories/packaging/swift-package-manager.md)|U: 🔍 Unknown status|
-|[Yarn](./categories/packaging/yarn.md)|U: 🔍 Unknown status|
+|[Yarn](./categories/packaging/yarn.md)|D: ❌ Appears to be unsupported|
 
 ## Category: Git-Aware Local Tools
 
