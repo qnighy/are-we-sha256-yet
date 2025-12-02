@@ -17,4 +17,4 @@ None at the moment.
 
 ## Notes
 
-GitAhead is based on libgit2, which has partial SHA-256 support.
+GitAhead is based on libgit2, which has partial SHA-256 support. The [README.md](https://github.com/gitahead/gitahead/blob/master/README.md) lists libgit2 as a required dependency.

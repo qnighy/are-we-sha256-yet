@@ -18,4 +18,4 @@ None at the moment.
 
 ## Notes
 
-vim-fugitive wraps Git CLI commands, so SHA-256 support likely follows the underlying Git installation.
+vim-fugitive wraps Git CLI commands, so SHA-256 support likely follows the underlying Git installation. The [README](https://github.com/tpope/vim-fugitive/blob/master/README.markdown) explains: "The crown jewel of Fugitive is `:Git` (or just `:G`), which calls any arbitrary Git command" and notes it's "vaguely akin to `:!git` but with numerous improvements."

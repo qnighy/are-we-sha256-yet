@@ -18,4 +18,4 @@ None at the moment.
 
 ## Notes
 
-Magit primarily interfaces with the Git CLI, so SHA-256 support likely depends on the Git version being used.
+Magit primarily interfaces with the Git CLI, so SHA-256 support likely depends on the Git version being used. The [README](https://github.com/magit/magit/blob/main/README.md) describes Magit as "an interface to the version control system Git" and as a "Git porcelain," and the source code shows it uses functions like `magit-call-git` to invoke Git commands.

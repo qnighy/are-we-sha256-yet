@@ -18,4 +18,4 @@ None at the moment.
 
 ## Notes
 
-Android Studio is based on IntelliJ IDEA and uses similar Git integration. Likely uses JGit for some operations with potential fallback to Git CLI.
+Android Studio is based on IntelliJ IDEA and uses similar Git integration. The [official Android Studio page](https://developer.android.com/studio/intro) states: "Android Studio is the official Integrated Development Environment (IDE) for Android app development, based on IntelliJ IDEA." It likely uses JGit for some operations with potential fallback to Git CLI, similar to IntelliJ IDEA.

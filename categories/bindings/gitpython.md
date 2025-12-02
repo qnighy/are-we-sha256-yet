@@ -19,4 +19,4 @@ None at the moment.
 
 ## Notes
 
-GitPython wraps the Git CLI and inherits its SHA-256 support status. Since the official Git implementation appears to be supported (Status B), GitPython should work with SHA-256 repositories when using a sufficiently recent version of Git.
+GitPython wraps the Git CLI and inherits its SHA-256 support status. The [README](https://github.com/gitpython-developers/GitPython/blob/main/README.md) states: "It provides abstractions of git objects for easy access of repository data often backed by calling the `git` command-line program." Since the official Git implementation appears to be supported (Status B), GitPython should work with SHA-256 repositories when using a sufficiently recent version of Git.

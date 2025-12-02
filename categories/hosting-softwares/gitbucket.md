@@ -18,4 +18,4 @@ None at the moment.
 
 ## Notes
 
-GitBucket's support for SHA-256 Git repositories has not been documented or verified. GitBucket uses JGit as its underlying Git implementation, which has known SHA-256 compatibility issues. This dependency relationship warrants investigation. This needs verification.
+GitBucket's support for SHA-256 Git repositories has not been documented or verified. GitBucket uses JGit as its underlying Git implementation, as shown in its [build.sbt](https://github.com/gitbucket/gitbucket/blob/master/build.sbt) where it declares dependencies on `org.eclipse.jgit` packages. JGit has known SHA-256 compatibility issues. This dependency relationship warrants investigation. This needs verification.

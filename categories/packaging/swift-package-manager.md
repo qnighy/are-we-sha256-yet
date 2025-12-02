@@ -18,4 +18,4 @@ None at the moment.
 
 ## Notes
 
-Swift Package Manager relies on libgit2 for Git operations. While libgit2 has experimental SHA-256 support (behind the EXPERIMENTAL_SHA256 flag), this does not automatically mean Swift Package Manager supports SHA-256 repositories. The support depends on both the libgit2 version/build configuration used and whether Swift Package Manager itself properly handles 64-character SHA-256 hashes (vs 40-character SHA-1 hashes) in its own code. This needs verification.
+Swift Package Manager shells out to the system Git CLI for Git operations. The [GitRepository.swift source code](https://github.com/apple/swift-package-manager/blob/main/Sources/SourceControl/GitRepository.swift) shows it uses `GitShellHelper` to execute git commands via `AsyncProcess` rather than using a Git library. While this means it delegates Git operations to the system Git, SHA-256 support also depends on whether Swift Package Manager itself properly handles 64-character SHA-256 hashes (vs 40-character SHA-1 hashes) in its own code. This needs verification.

@@ -17,4 +17,4 @@ None found at the moment.
 
 ## Notes
 
-Git Extensions uses LibGit2Sharp (a .NET binding for libgit2), which has partial SHA-256 support.
+Git Extensions wraps the Git CLI for its operations. The [GitModule.cs source code](https://github.com/gitextensions/gitextensions/blob/master/src/app/GitCommands/Git/GitModule.cs) shows it executes Git commands through `GitCommandRunner` and `Executable` wrappers that call the git executable. SHA-256 support would depend on the underlying Git installation.

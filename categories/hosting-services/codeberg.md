@@ -18,4 +18,4 @@ None at the moment.
 
 ## Notes
 
-Codeberg's support for SHA-256 Git repositories has not been documented or verified. Codeberg runs on Gitea, so its SHA-256 support depends on Gitea's capabilities. However, additional service-level considerations may apply. This needs verification.
+Codeberg's support for SHA-256 Git repositories has not been documented or verified. Codeberg runs on Forgejo (a Gitea fork), as evidenced by the [Codeberg documentation](https://docs.codeberg.org/) and version strings visible on the site. Its SHA-256 support depends on Forgejo/Gitea's capabilities. However, additional service-level considerations may apply. This needs verification.
