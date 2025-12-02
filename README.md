@@ -42,18 +42,18 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 
 |Software|Status|
 |---|---|
-|[Fork](./categories/frontends/fork.md)|D: ❌ Appears to be unsupported|
+|[Fork](./categories/frontends/fork.md)|U: 🔍 Unknown status|
 |[Git (CLI)](./categories/frontends/git.md)|A: ✅ Support has been officially declared|
 |[Git Cola](./categories/frontends/git-cola.md)|U: 🔍 Unknown status|
 |[Git Extensions](./categories/frontends/git-extensions.md)|U: 🔍 Unknown status|
 |[GitAhead](./categories/frontends/gitahead.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[GitKraken](./categories/frontends/gitkraken.md)|U: 🔍 Unknown status|
 |[LazyGit](./categories/frontends/lazygit.md)|U: 🔍 Unknown status|
-|[SmartGit](./categories/frontends/smartgit.md)|D: ❌ Appears to be unsupported|
-|[SourceTree](./categories/frontends/sourcetree.md)|D: ❌ Appears to be unsupported|
+|[SmartGit](./categories/frontends/smartgit.md)|U: 🔍 Unknown status|
+|[SourceTree](./categories/frontends/sourcetree.md)|U: 🔍 Unknown status|
 |[Sublime Merge](./categories/frontends/sublime-merge.md)|A: ✅ Support has been officially declared|
 |[TortoiseGit](./categories/frontends/tortoisegit.md)|U: 🔍 Unknown status|
-|[Tower](./categories/frontends/tower.md)|D: ❌ Appears to be unsupported|
+|[Tower](./categories/frontends/tower.md)|U: 🔍 Unknown status|
 |[Ungit](./categories/frontends/ungit.md)|U: 🔍 Unknown status|
 
 ## Category: Editor Git Interfaces
