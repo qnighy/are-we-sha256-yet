@@ -50,26 +50,26 @@
 
 ### Category: `packaging`: Packaging/Dependency Management Softwares
 
-- npm CLI
-- Yarn
-- Cargo
-- Bundler
-- pnpm
-- Composer
-- pip
-- Poetry
-- Swift Package Manager
+- ~npm CLI~ done
+- ~Yarn~ done
+- ~Cargo~ done
+- ~Bundler~ done
+- ~pnpm~ done
+- ~Composer~ done
+- ~pip~ done
+- ~Poetry~ done
+- ~Swift Package Manager~ done
 
 ### Category: `local-tools`: Git-Aware Local Tools
 
-- lint-staged
-- Husky
-- pre-commit
-- Changesets
-- semantic-release
-- lefthook
-- gitlint
-- release-it
+- ~lint-staged~ done
+- ~Husky~ done
+- ~pre-commit~ done
+- ~Changesets~ done
+- ~semantic-release~ done
+- ~lefthook~ done
+- ~gitlint~ done
+- ~release-it~ done
 
 ### Category: `hosting-softwares`: Git Hosting Softwares
 

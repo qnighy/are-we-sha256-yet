@@ -84,6 +84,19 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[Swift Package Manager](./categories/packaging/swift-package-manager.md)|U: 🔍 Unknown status|
 |[Yarn](./categories/packaging/yarn.md)|U: 🔍 Unknown status|
 
+## Category: Git-Aware Local Tools
+
+|Software|Status|
+|---|---|
+|[Changesets](./categories/local-tools/changesets.md)|U: 🔍 Unknown status|
+|[gitlint](./categories/local-tools/gitlint.md)|U: 🔍 Unknown status|
+|[Husky](./categories/local-tools/husky.md)|U: 🔍 Unknown status|
+|[lefthook](./categories/local-tools/lefthook.md)|U: 🔍 Unknown status|
+|[lint-staged](./categories/local-tools/lint-staged.md)|U: 🔍 Unknown status|
+|[pre-commit](./categories/local-tools/pre-commit.md)|U: 🔍 Unknown status|
+|[release-it](./categories/local-tools/release-it.md)|U: 🔍 Unknown status|
+|[semantic-release](./categories/local-tools/semantic-release.md)|U: 🔍 Unknown status|
+
 # FAQ
 
 ## How can we switch to SHA-256 repositories?
