@@ -6,6 +6,23 @@ This file is a documentation file describing the contents and purpose of the rep
 
 This repository collects Git ecosystem statuses on SHA-256 object hashes, which is going to be the new default for repositories created in Git 3.0.
 
+## CRITICAL RULES FOR AI AGENTS
+
+**NEVER**:
+- Fabricate commit hashes, URLs, issue numbers, or any citations
+- Assume support based on dependencies alone (dependencies' SHA-256 support does NOT imply the dependent software supports it)
+- Create citations from patterns or memory without verification
+- Rate software as B (supported) or A (officially supported) without explicit, verified evidence
+- Use truncated or partial commit hashes
+
+**ALWAYS**:
+- Use tools (curl, gh, grep, GitHub API) to verify all evidence before citing
+- Mark status as U (Unknown) when evidence is uncertain or absent
+- State "No specific evidence found" explicitly when no evidence exists
+- Test all URLs and links before including them in documentation
+- Verify commit SHAs exist via GitHub API before citing them
+- Show your verification process when documenting
+
 ## Scopes
 
 Although related to SHA-256 issues, SHA-1 collision detection is out of scope for this repository.
@@ -53,8 +70,39 @@ When adding or updating software documentation in this repository, follow these 
    - Open issues with specific bugs indicate partial or no support (C or D rating)
    - Lack of any discussion may indicate unknown status (U rating)
    - Consider the implementation details (e.g., dependencies on libraries with known support status)
+   - **Important**: Having SHA-256 support in a dependency does NOT automatically imply the dependent software supports SHA-256, as there is a fair chance that software hardcodes commit hash lengths or makes other SHA-1 assumptions. Each software must be evaluated independently.
 
-### 2. Update the Software Entry
+### 2. Verify All Evidence
+
+**Before citing any evidence, you MUST verify it exists:**
+
+1. **For commit SHAs**:
+   - Verify via GitHub API: `curl https://api.github.com/repos/{owner}/{repo}/commits/{sha}`
+   - Never use truncated hashes
+   - If verification fails, do NOT cite it
+
+2. **For issues/PRs**:
+   - Verify via GitHub API or web interface
+   - Provide issue number, title, and URL
+   - Confirm the issue content is relevant to SHA-256
+
+3. **For URLs and documentation**:
+   - Test that links are accessible
+   - Verify the content actually discusses SHA-256 support
+
+4. **When evidence cannot be found or verified**:
+   - Set status to U (Unknown)
+   - State "No specific SHA-256 issues or documentation found" in Summary section
+   - Do NOT fabricate or assume evidence
+
+**Verification Checklist**:
+- [ ] All URLs tested and accessible
+- [ ] Commit SHAs verified via API calls
+- [ ] Issue numbers confirmed to exist and be relevant
+- [ ] No evidence fabricated, assumed, or inferred
+- [ ] Status reflects actual verified findings
+
+### 3. Update the Software Entry
 
 1. **Create or update the documentation file**:
    - Navigate to the appropriate category directory under `categories/`
@@ -69,29 +117,33 @@ When adding or updating software documentation in this repository, follow these 
 
    Brief summary of the support status.
 
-   ## Evidence
+   ## Summary issues and articles
 
    - Link to official documentation, release notes, or source code
-   - Version information where support was added/confirmed
-   - Any relevant test results or verification steps
+   - For issues: Include issue number, title, URL, and brief description
+   - State "No specific SHA-256 issues or documentation found" if no evidence exists
+   - **ONLY include verified, real citations**
 
    ## Implementation Details
 
    - Technical details about how SHA-256 is supported
    - Any limitations or caveats
    - Configuration requirements if applicable
+   - Evidence of how the software handles Git operations (e.g., source code links)
 
    ## Notes
 
    - Additional context or considerations
    - Known issues or workarounds
+   - Explanation of why status is uncertain (for U ratings)
+   - Links to source code showing implementation details
    ```
 
 3. **Mark as completed in softwares-todo.md**:
    - Add strikethrough (~) around the software name to indicate completion
    - Example: `~JGit~ done`
 
-### 3. Reflect the Changes in README.md
+### 4. Reflect the Changes in README.md
 
 1. **Add the software to the appropriate category table**:
    - Find the corresponding category section (e.g., "## Category: Core Git Implementations")
