@@ -50,7 +50,7 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 |[GitKraken](./categories/frontends/gitkraken.md)|U: 🔍 Unknown status|
 |[LazyGit](./categories/frontends/lazygit.md)|U: 🔍 Unknown status|
 |[SmartGit](./categories/frontends/smartgit.md)|U: 🔍 Unknown status|
-|[SourceTree](./categories/frontends/sourcetree.md)|U: 🔍 Unknown status|
+|[SourceTree](./categories/frontends/sourcetree.md)|B: 🟢 Appears to be supported|
 |[Sublime Merge](./categories/frontends/sublime-merge.md)|A: ✅ Support has been officially declared|
 |[TortoiseGit](./categories/frontends/tortoisegit.md)|U: 🔍 Unknown status|
 |[Tower](./categories/frontends/tower.md)|U: 🔍 Unknown status|
