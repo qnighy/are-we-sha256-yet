@@ -1,142 +1,142 @@
 ### Category: `core`: Core Git Implementations
 
-- ~Git (official implementation)~ done
-- ~libgit2~ done
-- ~JGit~ done
-- ~go-git~ done
-- ~Dulwich~ done
-- ~isomorphic-git~ done
-- ~gitoxide~ done
-- ~git9~ done
+- [x] Git (official implementation)
+- [x] libgit2
+- [x] JGit
+- [x] go-git
+- [x] Dulwich
+- [x] isomorphic-git
+- [x] gitoxide
+- [x] git9
 
 ### Category: `bindings`: Git Bindings
 
-- ~pygit2~ done
-- ~rugged~ done
-- ~git2-rs~ done
-- ~NodeGit~ done
-- ~GitPython~ done
-- ~LibGit2Sharp~ done
-- ~git2go~ done
-- ~ObjectiveGit~ done
+- [x] pygit2
+- [x] rugged
+- [x] git2-rs
+- [x] NodeGit
+- [x] GitPython
+- [x] LibGit2Sharp
+- [x] git2go
+- [x] ObjectiveGit
 
 ### Category: `frontends`: Standalone Git Frontends
 
-- ~Git (incl. git-gui and gitk)~ done
-- ~GitKraken~ done
-- ~SourceTree~ done
-- ~Git Extensions~ done
-- ~GitAhead~ done
-- ~TortoiseGit~ done
-- ~Git Cola~ done
-- ~SmartGit~ done
-- ~Tower~ done
-- ~Sublime Merge~ done
-- ~Fork~ done
-- ~LazyGit~ done
-- ~Ungit~ done
+- [x] Git (incl. git-gui and gitk)
+- [x] GitKraken
+- [x] SourceTree
+- [x] Git Extensions
+- [x] GitAhead
+- [x] TortoiseGit
+- [x] Git Cola
+- [x] SmartGit
+- [x] Tower
+- [x] Sublime Merge
+- [x] Fork
+- [x] LazyGit
+- [x] Ungit
 
 ### Category: `editors`: Editor Git Interfaces
 
-- ~VS Code Git integration~ done
-- ~IntelliJ IDEA Git~ done
-- ~Magit~ done
-- ~vim-fugitive~ done
-- ~Eclipse EGit~ done
-- ~Android Studio Git~ done
-- ~GitLens (VS Code)~ done
-- ~Xcode Source Control~ done
-- ~Atom GitHub package~ done
+- [x] VS Code Git integration
+- [x] IntelliJ IDEA Git
+- [x] Magit
+- [x] vim-fugitive
+- [x] Eclipse EGit
+- [x] Android Studio Git
+- [x] GitLens (VS Code)
+- [x] Xcode Source Control
+- [x] Atom GitHub package
 
 ### Category: `packaging`: Packaging/Dependency Management Softwares
 
-- ~npm CLI~ done
-- ~Yarn~ done
-- ~Cargo~ done
-- ~Bundler~ done
-- ~pnpm~ done
-- ~Composer~ done
-- ~pip~ done
-- ~Poetry~ done
-- ~Swift Package Manager~ done
+- [x] npm CLI
+- [x] Yarn
+- [x] Cargo
+- [x] Bundler
+- [x] pnpm
+- [x] Composer
+- [x] pip
+- [x] Poetry
+- [x] Swift Package Manager
 
 ### Category: `local-tools`: Git-Aware Local Tools
 
-- ~lint-staged~ done
-- ~Husky~ done
-- ~pre-commit~ done
-- ~Changesets~ done
-- ~semantic-release~ done
-- ~lefthook~ done
-- ~gitlint~ done
-- ~release-it~ done
+- [x] lint-staged
+- [x] Husky
+- [x] pre-commit
+- [x] Changesets
+- [x] semantic-release
+- [x] lefthook
+- [x] gitlint
+- [x] release-it
 
 ### Category: `hosting-softwares`: Git Hosting Softwares
 
-- ~Gitea~ done
-- ~Gogs~ done
-- ~GitLab Community Edition~ done
-- ~GitBucket~ done
-- ~Pagure~ done
-- ~RhodeCode~ done
-- ~Kallithea~ done
-- ~Phorge~ done
+- [x] Gitea
+- [x] Gogs
+- [x] GitLab Community Edition
+- [x] GitBucket
+- [x] Pagure
+- [x] RhodeCode
+- [x] Kallithea
+- [x] Phorge
 
 ### Category: `hosting-services`: Git Hosting Services
 
-- ~GitHub~ done
-- ~GitLab.com~ done
-- ~Bitbucket Cloud~ done
-- ~Azure DevOps Repos~ done
-- ~AWS CodeCommit~ done
-- ~SourceHut~ done
-- ~Codeberg~ done
-- ~Google Source Repositories~ done
+- [x] GitHub
+- [x] GitLab.com
+- [x] Bitbucket Cloud
+- [x] Azure DevOps Repos
+- [x] AWS CodeCommit
+- [x] SourceHut
+- [x] Codeberg
+- [x] Google Source Repositories
 
 ### Category: `ci`: CI/CD Services
 
-- GitHub Actions
-- GitLab CI/CD
-- CircleCI
-- Travis CI
-- Jenkins
-- Azure Pipelines
-- Buildkite
-- TeamCity
+- [ ] GitHub Actions
+- [ ] GitLab CI/CD
+- [ ] CircleCI
+- [ ] Travis CI
+- [ ] Jenkins
+- [ ] Azure Pipelines
+- [ ] Buildkite
+- [ ] TeamCity
 
 ### Category: `package-registries`: Package Registries
 
-- npm Registry
-- Crates.io
-- Packagist
-- PyPI
-- RubyGems
-- NuGet
+- [ ] npm Registry
+- [ ] Crates.io
+- [ ] Packagist
+- [ ] PyPI
+- [ ] RubyGems
+- [ ] NuGet
 
 ### Category: `git-aware-services`: Git-Aware Services
 
-- Dependabot
-- Renovate
-- Snyk
-- Mergify
-- SonarCloud
-- Codecov
+- [ ] Dependabot
+- [ ] Renovate
+- [ ] Snyk
+- [ ] Mergify
+- [ ] SonarCloud
+- [ ] Codecov
 
 ### Category: `monitoring-management-softwares`: Other Monitoring/Management Softwares
 
-- Sentry
-- Rollbar
-- Datadog
-- New Relic
+- [ ] Sentry
+- [ ] Rollbar
+- [ ] Datadog
+- [ ] New Relic
 
 ### Category: `vcs`: VCS Overlays
 
-- Jujutsu (Jj)
-- Game of Trees
-- Sapling
+- [ ] Jujutsu (Jj)
+- [ ] Game of Trees
+- [ ] Sapling
 
 ### Category: `others`: Others
 
-- Git LFS
-- git-annex
-- BFG Repo-Cleaner
+- [ ] Git LFS
+- [ ] git-annex
+- [ ] BFG Repo-Cleaner
