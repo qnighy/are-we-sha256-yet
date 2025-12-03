@@ -103,6 +103,17 @@
 - [ ] Azure Pipelines
 - [ ] Buildkite
 - [ ] TeamCity
+- [ ] Drone CI
+- [ ] Bamboo
+- [ ] AppVeyor
+- [ ] Woodpecker CI
+- [ ] Harness
+- [ ] Concourse CI
+- [ ] Codefresh
+- [ ] Semaphore CI
+- [ ] Bitrise
+- [ ] Buddy
+- [ ] GoCD
 
 ### Category: `package-registries`: Package Registries
 
@@ -112,6 +123,15 @@
 - [ ] PyPI
 - [ ] RubyGems
 - [ ] NuGet
+- [ ] Maven Central
+- [ ] GitHub Packages
+- [ ] GitLab Package Registry
+- [ ] JFrog Artifactory
+- [ ] Sonatype Nexus
+- [ ] Hex.pm
+- [ ] pub.dev
+- [ ] CocoaPods
+- [ ] Swift Package Registry
 
 ### Category: `git-aware-services`: Git-Aware Services
 
@@ -121,6 +141,20 @@
 - [ ] Mergify
 - [ ] SonarCloud
 - [ ] Codecov
+- [ ] Coveralls
+- [ ] Codacy
+- [ ] DeepSource
+- [ ] Code Climate
+- [ ] Sourcegraph
+- [ ] Gitpod
+- [ ] GitHub Codespaces
+- [ ] Vercel
+- [ ] Netlify
+- [ ] Cloudflare Pages
+- [ ] Render
+- [ ] Railway
+- [ ] Fly.io
+- [ ] Heroku
 
 ### Category: `monitoring-management-softwares`: Other Monitoring/Management Softwares
 
@@ -128,6 +162,10 @@
 - [ ] Rollbar
 - [ ] Datadog
 - [ ] New Relic
+- [ ] Bugsnag
+- [ ] Airbrake
+- [ ] Honeybadger
+- [ ] AppSignal
 
 ### Category: `vcs`: VCS Overlays
 
@@ -140,3 +178,50 @@
 - [ ] Git LFS
 - [ ] git-annex
 - [ ] BFG Repo-Cleaner
+- [ ] git-filter-repo
+- [ ] gh CLI
+- [ ] glab CLI
+- [ ] hub
+- [ ] git-subtree
+- [ ] git-subrepo
+- [ ] myrepos
+- [ ] vcstool
+- [ ] repo (Android)
+- [ ] git-Town
+- [ ] git-flow
+- [ ] git-absorb
+- [ ] git-branchless
+- [ ] Gerrit
+- [ ] Phabricator
+- [ ] Review Board
+- [ ] Crucible
+- [ ] Upsource
+- [ ] Bazel
+- [ ] Buck2
+- [ ] Nix
+- [ ] Guix
+- [ ] Homebrew
+- [ ] standard-version
+- [ ] auto
+- [ ] Release Drafter
+- [ ] semantic-release-action
+- [ ] commitizen
+- [ ] commitlint
+- [ ] conventional-changelog
+- [ ] cargo-release
+- [ ] goreleaser
+- [ ] git-cliff
+- [ ] git2consul
+- [ ] Flux (GitOps)
+- [ ] ArgoCD
+- [ ] Helm
+- [ ] git-crypt
+- [ ] git-secret
+- [ ] GitGuardian
+- [ ] TruffleHog
+- [ ] detect-secrets
+- [ ] gitleaks
+- [ ] DVC (Data Version Control)
+- [ ] MLflow
+- [ ] Weights & Biases
+- [ ] ClearML
