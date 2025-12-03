@@ -10,6 +10,13 @@ Since Git's inception, SHA-1 has been used as this hash function. However, due t
 
 However, in reality, many existing ecosystems are likely dependent on the hash function being SHA-1. Therefore, this repository attempts to summarize the ecosystem's support status.
 
+# Support Status Summary
+
+There are currently two important blockers to widespread adoption of SHA-256 repositories:
+
+- libgit2. Many Git-related software use the C library, rather than `libgit.a` provided by the official Git implementation. libgit2's SHA-256 support is currently feature-flagged behind `EXPERIMENTAL_SHA256` and most libgit2-based bindings would need to wait for its stabilization.
+- GitHub. It currently lacks the whole support for SHA-256 repositories, and we don't need to explain how important it is.
+
 # Softwares by Category
 
 ## Category: Core Git Implementations
