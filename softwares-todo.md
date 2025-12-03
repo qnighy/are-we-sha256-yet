@@ -58,6 +58,9 @@
 - [x] Composer
 - [x] pip
 - [x] Poetry
+- [ ] Pipenv
+- [ ] Rye
+- [ ] uv
 - [x] Swift Package Manager
 
 ### Category: `local-tools`: Git-Aware Local Tools
