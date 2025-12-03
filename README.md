@@ -74,7 +74,7 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 
 |Software|Status|
 |---|---|
-|[Bundler](./categories/packaging/bundler.md)|U: 🔍 Unknown status|
+|[Bundler](./categories/packaging/bundler.md)|B: 🟢 Appears to be supported|
 |[Cargo](./categories/packaging/cargo.md)|D: ❌ Appears to be unsupported|
 |[Composer](./categories/packaging/composer.md)|U: 🔍 Unknown status|
 |[npm CLI](./categories/packaging/npm.md)|B: 🟢 Appears to be supported|
