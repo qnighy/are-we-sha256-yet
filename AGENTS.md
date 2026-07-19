@@ -51,11 +51,7 @@ This repository is organized as follows:
 
 ### Documentation Structure
 
-Each software entry should be documented in a markdown file within the appropriate category directory. The file should contain:
-- Support status assessment (A/B/C/D rating)
-- Evidence and references supporting the assessment
-- Version information where applicable
-- Notes on implementation details or limitations
+Each software entry is documented in a markdown file within the appropriate category directory under `categories/`. See [docs/document-format.md](./docs/document-format.md) for the file format.
 
 The `softwares-todo.md` file serves as a master checklist, with completed items marked with strikethrough (~) when they have been properly documented in the `categories/` directory.
 
@@ -116,95 +112,7 @@ When adding or updating software documentation in this repository, follow these 
    - Create the directory if it doesn't exist (e.g., `categories/bindings/`)
    - Create or update the markdown file for the software (e.g., `categories/core/jgit.md`)
 
-2. **Structure the documentation file**:
-   ```markdown
-   # Software Name
-
-   ## Support Status: [A/B/C/D/U]
-
-   Brief summary of the support status.
-
-   ## Summary issues and articles
-
-   **PURPOSE**: This section is EXCLUSIVELY for links to external resources (GitHub issues, pull requests, 
-   official documentation, blog posts, mailing list threads, etc.) that discuss SHA-256 support.
-   
-   **WHAT TO INCLUDE**:
-   - Links to GitHub issues/PRs with issue numbers, titles, and URLs
-   - Links to official documentation or release notes mentioning SHA-256
-   - Links to external blog posts, mailing lists, or forum discussions
-   - Links to specific commits or source code files on GitHub/GitLab
-   - Brief description of what each link contains
-   
-   **WHAT NOT TO INCLUDE**:
-   - ❌ Manual testing results (goes in "Manual testing" section)
-   - ❌ Our own analysis or conclusions (goes in "Notes" section)
-   - ❌ Summary statements like "appears to work" or "testing confirmed" (goes in "Notes")
-   - ❌ Any content that isn't a citation to an external resource
-   
-   **IF NO EXTERNAL RESOURCES EXIST**:
-   - State exactly: "No specific SHA-256 issues or documentation found."
-   - Do NOT put any other content in this section
-
-   ## Implementation Details
-
-   - Technical details about how SHA-256 is supported
-   - Any limitations or caveats
-   - Configuration requirements if applicable
-   - Evidence of how the software handles Git operations (e.g., source code links)
-
-   ## Notes
-
-   - Additional context or considerations
-   - Known issues or workarounds
-   - Explanation of why status is uncertain (for U ratings)
-   - Links to source code showing implementation details
-   - Summary of manual testing findings (if applicable)
-   
-   ## Manual testing
-   
-   **PURPOSE**: Document hands-on testing of the software with SHA-256 Git repositories.
-   
-   - Include specific version numbers tested (e.g., "npm 11.6.1")
-   - Describe the test scenario (e.g., "Installing package from SHA-256 Git repository")
-   - Document the outcome: success or failure
-   - Include exact error messages if the test failed
-   - Note any relevant details (e.g., "package-lock.json contained full SHA-256 hash")
-   - If no manual testing was performed, omit this section entirely
-
-### Example: Correct vs Incorrect Documentation
-
-**❌ INCORRECT - DO NOT DO THIS**:
-```markdown
-## Summary issues and articles
-
-Manual testing confirmed that npm successfully works with SHA-256 repositories.
-```
-
-**✅ CORRECT - DO THIS INSTEAD**:
-```markdown
-## Summary issues and articles
-
-No specific SHA-256 issues or documentation found.
-
-## Notes
-
-Based on manual testing, npm CLI properly handles SHA-256 Git repositories.
-
-## Manual testing
-
-Manual testing showed that npm 11.6.1 was able to install a package from a SHA-256 Git repository without errors.
-```
-
-**✅ ALSO CORRECT - When external resources exist**:
-```markdown
-## Summary issues and articles
-
-- Issue #12345: [Add support for SHA-256 repositories](https://github.com/example/repo/issues/12345) - Closed as completed, SHA-256 support was added in v2.0.0
-- PR #23456: [Implement SHA-256 object format](https://github.com/example/repo/pull/23456) - Merged, added full SHA-256 support
-- [Official documentation on SHA-256](https://example.com/docs/sha256) - Documents SHA-256 configuration options
-```
-   ```
+2. **Structure the documentation file** following the format in [docs/document-format.md](./docs/document-format.md).
 
 3. **Mark as completed in softwares-todo.md**:
    - Add strikethrough (~) around the software name to indicate completion
