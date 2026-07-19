@@ -38,16 +38,15 @@ This repository focuses exclusively on SHA-256 **Git object hashes** (the hash f
 
 This repository is organized as follows:
 
-- **`AGENTS.md`**: This file, containing documentation and instructions for LLM-based agents
-- **`README.md`**: Main project documentation and overview
-- **`softwares-todo.md`**: Master list of software to evaluate, organized by category
-- **`categories/`**: Directory containing detailed documentation for software by category
-  - **`core/`**: Core Git implementations
-    - `libgit.md`: Documentation for the official Git implementation
-    - `libgit2.md`: Documentation for libgit2 library
-  - (Additional category directories will be created as software entries are documented)
-- **`.github/`**: GitHub-specific configuration
-  - `copilot-instructions.md`: Instructions for GitHub Copilot integration
+- AGENTS.md: This file, containing documentation and instructions for LLM-based agents
+- README.md: Main project documentation and overview
+- docs/: other docs
+- categories/: Directory containing detailed documentation for software by category
+  - core/: Core Git implementations
+    - libgit.md: Documentation for the official Git implementation
+    - libgit2.md: Documentation for libgit2 library
+    - etc.
+  - etc.
 
 ### Documentation Structure
 
