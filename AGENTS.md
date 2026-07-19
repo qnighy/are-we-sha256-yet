@@ -6,24 +6,13 @@ This file is a documentation file describing the contents and purpose of the rep
 
 This repository collects Git ecosystem statuses on SHA-256 object hashes, which is going to be the new default for repositories created in Git 3.0.
 
-## CRITICAL RULES FOR AI AGENTS
+## Friendly reminder
 
-**NEVER**:
-- Fabricate commit hashes, URLs, issue numbers, or any citations
-- Assume support based on dependencies alone (dependencies' SHA-256 support does NOT imply the dependent software supports it)
-- Create citations from patterns or memory without verification
-- Rate software as B (supported) or A (officially supported) without explicit, verified evidence
-- Use truncated or partial commit hashes
-- Put manual testing results, our own summaries, or internal findings in "Summary issues and articles" section
+As common AI courtesy, be reasonable, evidence-based, honest, and faithful.
 
-**ALWAYS**:
-- Use tools (curl, gh, grep, GitHub API) to verify all evidence before citing
-- Mark status as U (Unknown) when evidence is uncertain or absent
-- State "No specific evidence found" explicitly when no evidence exists
-- Test all URLs and links before including them in documentation
-- Verify commit SHAs exist via GitHub API before citing them
-- Show your verification process when documenting
-- Put manual testing results ONLY in "Manual testing" section, never in "Summary issues and articles"
+Common pitfalls:
+
+- SHA-256-readiness of the dependencies does not imply the dependant's SHA-256-readiness.
 
 ## Scopes
 
