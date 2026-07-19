@@ -2,6 +2,14 @@
 
 Each software entry is a markdown file within the appropriate category directory under `categories/` (create the directory if it doesn't exist yet, e.g. `categories/bindings/`). The filename is derived from the software name, e.g. `categories/core/jgit.md`.
 
+## Support Status Legend
+
+- A: ✅ Support has been officially declared
+- B: 🟢 Appears to be supported
+- C: 🟡 Appears to be partially supported or feature-flagged
+- D: ❌ Appears to be unsupported
+- U: 🔍 Unknown status
+
 ## Template
 
 ```markdown

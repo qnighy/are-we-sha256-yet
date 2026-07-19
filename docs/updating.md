@@ -1,0 +1,96 @@
+# Documentation Update Instructions
+
+When adding or updating software documentation in this repository, follow these steps.
+
+## 1. Research the Software
+
+1. **Search for evidence of SHA-256 support or issues**:
+   - Check official documentation, release notes, and changelogs
+   - Search the project's issue tracker or bug database for SHA-256 related issues
+   - Look for community forums, discussion boards, or support channels where users report problems
+   - Search for terms like "SHA-256", "SHA256", "sha256", "object format", "hash function", etc.
+   - Pay special attention to open issues reporting bugs or missing features related to SHA-256
+
+2. **Evaluate the evidence**:
+   - Official declarations of support are strongest evidence (A or B rating)
+   - Open issues with specific bugs indicate partial or no support (C or D rating)
+   - Lack of any discussion may indicate unknown status (U rating)
+   - Consider the implementation details (e.g., dependencies on libraries with known support status)
+   - **Important**: Having SHA-256 support in a dependency does NOT automatically imply the dependent software supports SHA-256, as there is a fair chance that software hardcodes commit hash lengths or makes other SHA-1 assumptions. Each software must be evaluated independently.
+
+## 2. Verify All Evidence
+
+**Before citing any evidence, you MUST verify it exists:**
+
+1. **For commit SHAs**:
+   - Verify via GitHub API: `curl https://api.github.com/repos/{owner}/{repo}/commits/{sha}`
+   - Never use truncated hashes
+   - If verification fails, do NOT cite it
+
+2. **For issues/PRs**:
+   - Verify via GitHub API or web interface
+   - Provide issue number, title, and URL
+   - Confirm the issue content is relevant to SHA-256
+
+3. **For URLs and documentation**:
+   - Test that links are accessible
+   - Verify the content actually discusses SHA-256 support
+
+4. **When evidence cannot be found or verified**:
+   - Set status to U (Unknown)
+   - State "No specific SHA-256 issues or documentation found" in Summary section
+   - Do NOT fabricate or assume evidence
+
+**Verification Checklist**:
+- [ ] All URLs tested and accessible
+- [ ] Commit SHAs verified via API calls
+- [ ] Issue numbers confirmed to exist and be relevant
+- [ ] No evidence fabricated, assumed, or inferred
+- [ ] Status reflects actual verified findings
+
+## 3. Update the Software Entry
+
+1. **Create or update the documentation file**:
+   - Navigate to the appropriate category directory under `categories/`
+   - Create the directory if it doesn't exist (e.g., `categories/bindings/`)
+   - Create or update the markdown file for the software (e.g., `categories/core/jgit.md`)
+
+2. **Structure the documentation file** following the format in [document-format.md](./document-format.md).
+
+3. **Mark as completed in softwares-todo.md**:
+   - Add strikethrough (~) around the software name to indicate completion
+   - Example: `~JGit~ done`
+
+## 4. Reflect the Changes in README.md
+
+1. **Add the software to the appropriate category table**:
+   - Find the corresponding category section (e.g., "## Category: Core Git Implementations")
+   - Add a new row to the table with the software name, link to documentation, and status
+   - Format: `|[Software Name](./categories/category/filename.md)|Status: Emoji Description|`
+
+2. **Create new category sections if needed**:
+   - If this is the first software documented in a category, create a new section:
+   ```markdown
+   ## Category: Category Name
+
+   |Software|Status|
+   |---|---|
+   |[Software Name](./categories/category/filename.md)|Status: Emoji Description|
+   ```
+
+3. **Maintain alphabetical order**:
+   - Keep software entries within each category sorted alphabetically
+   - Keep category sections in the order defined in [categories.md](./categories.md)
+
+## Example Workflow
+
+For adding JGit documentation:
+
+1. Research JGit for SHA-256 support:
+   - Search GitHub issues: https://github.com/eclipse-jgit/jgit/issues
+   - Search for "SHA-256" or "SHA256" in issue tracker
+   - Check official documentation and release notes
+   - Review any reported bugs or feature requests
+2. Create `categories/core/jgit.md` with proper documentation including links to relevant issues
+3. Update `softwares-todo.md`: change `JGit` to `~JGit~ done`
+4. Update `README.md`: add `|[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported|` to the Core Git Implementations table
