@@ -15,7 +15,7 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 There are currently two important blockers to widespread adoption of SHA-256 repositories:
 
 - libgit2. Many Git-related software use the C library, rather than `libgit.a` provided by the official Git implementation. libgit2's SHA-256 support is currently feature-flagged behind `EXPERIMENTAL_SHA256` and most libgit2-based bindings would need to wait for its stabilization.
-- GitHub. It currently lacks the whole support for SHA-256 repositories, and we don't need to explain how important it is.
+- GitHub. SHA-256 repository support is only in private preview, and SHA-256 repository creation is not yet publicly available. We don't need to explain how important it is.
 
 # Softwares by Category
 
@@ -125,7 +125,7 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |[Azure DevOps Repos](./categories/hosting-services/azure-devops-repos.md)|U: 🔍 Unknown status|
 |[Bitbucket Cloud](./categories/hosting-services/bitbucket-cloud.md)|U: 🔍 Unknown status|
 |[Codeberg](./categories/hosting-services/codeberg.md)|U: 🔍 Unknown status|
-|[GitHub](./categories/hosting-services/github.md)|D: ❌ Appears to be unsupported|
+|[GitHub](./categories/hosting-services/github.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[GitLab.com](./categories/hosting-services/gitlab-com.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[Google Source Repositories](./categories/hosting-services/google-source-repositories.md)|U: 🔍 Unknown status|
 |[SourceHut](./categories/hosting-services/sourcehut.md)|U: 🔍 Unknown status|
@@ -153,4 +153,4 @@ Mostly because SHA-256 hashes are longer than SHA-1 hashes, I suppose. Of course
 
 ## Why is this repository hosted on GitLab?
 
-Because **GitHub does not support SHA-256 repositories yet**! This repository itself uses SHA-256 object hashes to dogfood the technology we're tracking. By hosting on GitLab (which supports SHA-256 repos), we can demonstrate that SHA-256 repositories work in practice and identify compatibility issues firsthand.
+Because **GitHub does not publicly support SHA-256 repositories yet** (it is in private preview as of September 2026)! This repository itself uses SHA-256 object hashes to dogfood the technology we're tracking. By hosting on GitLab (which supports SHA-256 repos), we can demonstrate that SHA-256 repositories work in practice and identify compatibility issues firsthand.
