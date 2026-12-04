@@ -2,6 +2,9 @@
 
 This repository collects the support status of SHA-256 object hashes in the Git ecosystem, which is set to become the default for repositories created in Git 3.0.
 
+https://github.com/qnighy/are-we-sha256-yet
+https://gitlab.com/qnighy/are-we-sha256-yet
+
 # What is Git's SHA-256 Support?
 
 Git uses a model that links information in a DAG (Directed Acyclic Graph) structure using **hash functions** to efficiently and distributedly manage large data structures. In particular, hashes related to commit objects are called **commit hashes** and form the core of Git operations.
@@ -15,7 +18,7 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 There are currently two important blockers to widespread adoption of SHA-256 repositories:
 
 - libgit2. Many Git-related software use the C library, rather than `libgit.a` provided by the official Git implementation. libgit2's SHA-256 support is currently feature-flagged behind `EXPERIMENTAL_SHA256` and most libgit2-based bindings would need to wait for its stabilization.
-- GitHub. SHA-256 repository support is only in private preview, and SHA-256 repository creation is not yet publicly available. We don't need to explain how important it is.
+- GitHub. SHA-256 repositories have been in public preview since December 2026: new repositories can be created as SHA-256, but the feature is still a preview, and existing repositories cannot be converted. We don't need to explain how important it is.
 
 # Softwares by Category
 
@@ -150,7 +153,3 @@ I won't give a definitive recommendation here. However:
 ## Why does SHA-256 affect so many Git-related softwares?
 
 Mostly because SHA-256 hashes are longer than SHA-1 hashes, I suppose. Of course it's not the only reason: the core software must implement all the necessary changes to the format and the protocols, and additionally provide configuration points for repository initialization.
-
-## Why is this repository hosted on GitLab?
-
-Because **GitHub does not publicly support SHA-256 repositories yet** (it is in private preview as of September 2026)! This repository itself uses SHA-256 object hashes to dogfood the technology we're tracking. By hosting on GitLab (which supports SHA-256 repos), we can demonstrate that SHA-256 repositories work in practice and identify compatibility issues firsthand.
