@@ -60,7 +60,7 @@
 - [x] Poetry
 - [ ] Pipenv
 - [ ] Rye
-- [ ] uv
+- [x] uv
 - [x] Swift Package Manager
 
 ### Category: `local-tools`: Git-Aware Local Tools
@@ -117,6 +117,7 @@
 - [ ] Bitrise
 - [ ] Buddy
 - [ ] GoCD
+- [x] Argo CD
 
 ### Category: `package-registries`: Package Registries
 
@@ -216,7 +217,6 @@
 - [ ] git-cliff
 - [ ] git2consul
 - [ ] Flux (GitOps)
-- [ ] ArgoCD
 - [ ] Helm
 - [ ] git-crypt
 - [ ] git-secret

@@ -92,6 +92,7 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |[pnpm](./categories/packaging/pnpm.md)|B: 🟢 Appears to be supported|
 |[Poetry](./categories/packaging/poetry.md)|U: 🔍 Unknown status|
 |[Swift Package Manager](./categories/packaging/swift-package-manager.md)|U: 🔍 Unknown status|
+|[uv](./categories/packaging/uv.md)|D: ❌ Appears to be unsupported|
 |[Yarn](./categories/packaging/yarn.md)|D: ❌ Appears to be unsupported|
 
 ## Category: Git-Aware Local Tools
@@ -132,6 +133,12 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |[GitLab.com](./categories/hosting-services/gitlab-com.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[Google Source Repositories](./categories/hosting-services/google-source-repositories.md)|U: 🔍 Unknown status|
 |[SourceHut](./categories/hosting-services/sourcehut.md)|U: 🔍 Unknown status|
+
+## Category: CI/CD Services
+
+|Software|Status|
+|---|---|
+|[Argo CD](./categories/ci/argo-cd.md)|D: ❌ Appears to be unsupported|
 
 # FAQ
 
