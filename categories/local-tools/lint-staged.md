@@ -2,7 +2,7 @@
 
 - **Name:** lint-staged
 - **Description:** Run linters on git staged files
-- **Version:** 15.x
+- **Version:** 17.x
 - **Homepage:** https://github.com/lint-staged/lint-staged
 - **Repository:** https://github.com/lint-staged/lint-staged
 - **Issues:** https://github.com/lint-staged/lint-staged/issues

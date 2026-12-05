@@ -2,7 +2,7 @@
 
 - **Name:** semantic-release
 - **Description:** Fully automated version management and package publishing
-- **Version:** 24.x
+- **Version:** 26.x
 - **Homepage:** https://semantic-release.gitbook.io/
 - **Repository:** https://github.com/semantic-release/semantic-release
 - **Issues:** https://github.com/semantic-release/semantic-release/issues

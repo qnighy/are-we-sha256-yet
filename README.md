@@ -17,7 +17,7 @@ However, in reality, many existing ecosystems are likely dependent on the hash f
 
 There are currently two important blockers to widespread adoption of SHA-256 repositories:
 
-- libgit2. Many Git-related software use the C library, rather than `libgit.a` provided by the official Git implementation. libgit2's SHA-256 support is currently feature-flagged behind `EXPERIMENTAL_SHA256` and most libgit2-based bindings would need to wait for its stabilization.
+- libgit2. Many Git-related software use the C library, rather than `libgit.a` provided by the official Git implementation. libgit2's SHA-256 support is still feature-flagged behind `EXPERIMENTAL_SHA256` in the stable 1.9.x releases; it is enabled by default in the v2.0.0-rc.1 pre-release (October 2026), but most libgit2-based bindings would need to wait for a stable v2.0 release.
 - GitHub. SHA-256 repositories have been in public preview since December 2026: new repositories can be created as SHA-256, but the feature is still a preview, and existing repositories cannot be converted. We don't need to explain how important it is.
 
 # Softwares by Category
@@ -26,11 +26,11 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 
 |Software|Status|
 |---|---|
-|[Dulwich](./categories/core/dulwich.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[Dulwich](./categories/core/dulwich.md)|A: ✅ Support has been officially declared|
 |[git9](./categories/core/git9.md)|D: ❌ Appears to be unsupported|
-|[gitoxide](./categories/core/gitoxide.md)|D: ❌ Appears to be unsupported|
+|[gitoxide](./categories/core/gitoxide.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[go-git](./categories/core/go-git.md)|C: 🟡 Appears to be partially supported or feature-flagged|
-|[isomorphic-git](./categories/core/isomorphic-git.md)|U: 🔍 Unknown status|
+|[isomorphic-git](./categories/core/isomorphic-git.md)|D: ❌ Appears to be unsupported|
 |[JGit](./categories/core/jgit.md)|D: ❌ Appears to be unsupported|
 |[libgit](./categories/core/libgit.md)|A: ✅ Support has been officially declared|
 |[libgit2](./categories/core/libgit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
@@ -41,9 +41,9 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |---|---|
 |[git2-rs](./categories/bindings/git2-rs.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[git2go](./categories/bindings/git2go.md)|C: 🟡 Appears to be partially supported or feature-flagged|
-|[GitPython](./categories/bindings/gitpython.md)|B: 🟢 Appears to be supported|
-|[LibGit2Sharp](./categories/bindings/libgit2sharp.md)|C: 🟡 Appears to be partially supported or feature-flagged|
-|[NodeGit](./categories/bindings/nodegit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[GitPython](./categories/bindings/gitpython.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[LibGit2Sharp](./categories/bindings/libgit2sharp.md)|D: ❌ Appears to be unsupported|
+|[NodeGit](./categories/bindings/nodegit.md)|D: ❌ Appears to be unsupported|
 |[ObjectiveGit](./categories/bindings/objectivegit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[pygit2](./categories/bindings/pygit2.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[Rugged](./categories/bindings/rugged.md)|C: 🟡 Appears to be partially supported or feature-flagged|
@@ -52,17 +52,17 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 
 |Software|Status|
 |---|---|
-|[Fork](./categories/frontends/fork.md)|U: 🔍 Unknown status|
+|[Fork](./categories/frontends/fork.md)|D: ❌ Appears to be unsupported|
 |[Git (CLI)](./categories/frontends/git.md)|A: ✅ Support has been officially declared|
 |[Git Cola](./categories/frontends/git-cola.md)|U: 🔍 Unknown status|
-|[Git Extensions](./categories/frontends/git-extensions.md)|U: 🔍 Unknown status|
+|[Git Extensions](./categories/frontends/git-extensions.md)|D: ❌ Appears to be unsupported|
 |[GitAhead](./categories/frontends/gitahead.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[GitKraken](./categories/frontends/gitkraken.md)|U: 🔍 Unknown status|
-|[LazyGit](./categories/frontends/lazygit.md)|U: 🔍 Unknown status|
-|[SmartGit](./categories/frontends/smartgit.md)|U: 🔍 Unknown status|
+|[LazyGit](./categories/frontends/lazygit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[SmartGit](./categories/frontends/smartgit.md)|A: ✅ Support has been officially declared|
 |[SourceTree](./categories/frontends/sourcetree.md)|B: 🟢 Appears to be supported|
 |[Sublime Merge](./categories/frontends/sublime-merge.md)|A: ✅ Support has been officially declared|
-|[TortoiseGit](./categories/frontends/tortoisegit.md)|U: 🔍 Unknown status|
+|[TortoiseGit](./categories/frontends/tortoisegit.md)|D: ❌ Appears to be unsupported|
 |[Tower](./categories/frontends/tower.md)|U: 🔍 Unknown status|
 |[Ungit](./categories/frontends/ungit.md)|U: 🔍 Unknown status|
 
@@ -74,8 +74,8 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |[Atom GitHub package](./categories/editors/atom.md)|U: 🔍 Unknown status|
 |[Eclipse EGit](./categories/editors/egit.md)|D: ❌ Appears to be unsupported|
 |[GitLens](./categories/editors/gitlens.md)|U: 🔍 Unknown status|
-|[IntelliJ IDEA Git](./categories/editors/intellij.md)|U: 🔍 Unknown status|
-|[Magit](./categories/editors/magit.md)|U: 🔍 Unknown status|
+|[IntelliJ IDEA Git](./categories/editors/intellij.md)|C: 🟡 Appears to be partially supported or feature-flagged|
+|[Magit](./categories/editors/magit.md)|B: 🟢 Appears to be supported|
 |[vim-fugitive](./categories/editors/vim-fugitive.md)|U: 🔍 Unknown status|
 |[VS Code Git integration](./categories/editors/vscode.md)|D: ❌ Appears to be unsupported|
 |[Xcode Source Control](./categories/editors/xcode.md)|U: 🔍 Unknown status|
@@ -89,7 +89,7 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |[Composer](./categories/packaging/composer.md)|U: 🔍 Unknown status|
 |[npm CLI](./categories/packaging/npm.md)|B: 🟢 Appears to be supported|
 |[pip](./categories/packaging/pip.md)|U: 🔍 Unknown status|
-|[pnpm](./categories/packaging/pnpm.md)|B: 🟢 Appears to be supported|
+|[pnpm](./categories/packaging/pnpm.md)|D: ❌ Appears to be unsupported|
 |[Poetry](./categories/packaging/poetry.md)|U: 🔍 Unknown status|
 |[Swift Package Manager](./categories/packaging/swift-package-manager.md)|U: 🔍 Unknown status|
 |[uv](./categories/packaging/uv.md)|D: ❌ Appears to be unsupported|
@@ -102,9 +102,9 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |[Changesets](./categories/local-tools/changesets.md)|U: 🔍 Unknown status|
 |[gitlint](./categories/local-tools/gitlint.md)|U: 🔍 Unknown status|
 |[Husky](./categories/local-tools/husky.md)|U: 🔍 Unknown status|
-|[lefthook](./categories/local-tools/lefthook.md)|U: 🔍 Unknown status|
+|[lefthook](./categories/local-tools/lefthook.md)|B: 🟢 Appears to be supported|
 |[lint-staged](./categories/local-tools/lint-staged.md)|U: 🔍 Unknown status|
-|[pre-commit](./categories/local-tools/pre-commit.md)|U: 🔍 Unknown status|
+|[pre-commit](./categories/local-tools/pre-commit.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[release-it](./categories/local-tools/release-it.md)|U: 🔍 Unknown status|
 |[semantic-release](./categories/local-tools/semantic-release.md)|U: 🔍 Unknown status|
 
@@ -115,7 +115,7 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |[Gitea](./categories/hosting-softwares/gitea.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[GitBucket](./categories/hosting-softwares/gitbucket.md)|U: 🔍 Unknown status|
 |[GitLab Community Edition](./categories/hosting-softwares/gitlab-ce.md)|C: 🟡 Appears to be partially supported or feature-flagged|
-|[Gogs](./categories/hosting-softwares/gogs.md)|U: 🔍 Unknown status|
+|[Gogs](./categories/hosting-softwares/gogs.md)|D: ❌ Appears to be unsupported|
 |[Kallithea](./categories/hosting-softwares/kallithea.md)|U: 🔍 Unknown status|
 |[Pagure](./categories/hosting-softwares/pagure.md)|U: 🔍 Unknown status|
 |[Phorge](./categories/hosting-softwares/phorge.md)|U: 🔍 Unknown status|
@@ -127,8 +127,8 @@ There are currently two important blockers to widespread adoption of SHA-256 rep
 |---|---|
 |[AWS CodeCommit](./categories/hosting-services/aws-codecommit.md)|U: 🔍 Unknown status|
 |[Azure DevOps Repos](./categories/hosting-services/azure-devops-repos.md)|U: 🔍 Unknown status|
-|[Bitbucket Cloud](./categories/hosting-services/bitbucket-cloud.md)|U: 🔍 Unknown status|
-|[Codeberg](./categories/hosting-services/codeberg.md)|U: 🔍 Unknown status|
+|[Bitbucket Cloud](./categories/hosting-services/bitbucket-cloud.md)|D: ❌ Appears to be unsupported|
+|[Codeberg](./categories/hosting-services/codeberg.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[GitHub](./categories/hosting-services/github.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[GitLab.com](./categories/hosting-services/gitlab-com.md)|C: 🟡 Appears to be partially supported or feature-flagged|
 |[Google Source Repositories](./categories/hosting-services/google-source-repositories.md)|U: 🔍 Unknown status|

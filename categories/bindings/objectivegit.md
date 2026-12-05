@@ -2,7 +2,7 @@
 
 - **Name:** ObjectiveGit
 - **Description:** Objective-C bindings for libgit2
-- **Version:** 0.19.0
+- **Version:** 0.14.2
 - **Bindings for:** libgit2
 - **Homepage:** https://github.com/libgit2/objective-git
 - **Repository:** https://github.com/libgit2/objective-git

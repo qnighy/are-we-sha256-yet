@@ -2,7 +2,7 @@
 
 - **Name:** Rugged
 - **Description:** Ruby bindings for libgit2
-- **Version:** 1.7.2
+- **Version:** 1.9.6
 - **Bindings for:** libgit2
 - **Homepage:** https://github.com/libgit2/rugged
 - **Repository:** https://github.com/libgit2/rugged

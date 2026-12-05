@@ -2,7 +2,7 @@
 
 - **Name:** pip
 - **Description:** The Python package installer
-- **Version:** 24.x
+- **Version:** 26.x
 - **Homepage:** https://pip.pypa.io/
 - **Repository:** https://github.com/pypa/pip
 - **Issues:** https://github.com/pypa/pip/issues

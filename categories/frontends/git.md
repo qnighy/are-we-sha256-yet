@@ -15,8 +15,9 @@
 
 ## Individual issues
 
-None at the moment.
+- [gitk: Merge branch 'ti/support-sha256' (j6t/gitk@cf9d3c1ccd216ab0c1ae179e56463ede2e27a4a8)](https://github.com/j6t/gitk/commit/cf9d3c1ccd216ab0c1ae179e56463ede2e27a4a8): "gitk: Add support of SHA256 repositories"
+- [git-gui: Add support of SHA256 repo (j6t/git-gui@dab92fe42fad87a2f7067589a32ee08e70d5354b)](https://github.com/j6t/git-gui/commit/dab92fe42fad87a2f7067589a32ee08e70d5354b)
 
 ## Notes
 
-The official Git CLI supports SHA-256 repositories since version 2.29.0. However, explicit support status for git-gui and gitk tools is not documented.
+The official Git CLI supports SHA-256 repositories since version 2.29.0. Basic SHA-256 repository support for gitk and git-gui (replacing hardcoded 40-character hash lengths) was added upstream in July 2025 and is included in Git 2.51.0 and later.

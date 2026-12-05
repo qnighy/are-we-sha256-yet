@@ -2,7 +2,7 @@
 
 - **Name:** release-it
 - **Description:** Automate versioning and package publishing
-- **Version:** 17.x
+- **Version:** 21.x
 - **Homepage:** https://github.com/release-it/release-it
 - **Repository:** https://github.com/release-it/release-it
 - **Issues:** https://github.com/release-it/release-it/issues

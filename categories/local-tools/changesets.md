@@ -2,7 +2,7 @@
 
 - **Name:** Changesets
 - **Description:** A tool to manage versioning and changelogs with a focus on monorepos
-- **Version:** 2.x
+- **Version:** 3.x
 - **Homepage:** https://github.com/changesets/changesets
 - **Repository:** https://github.com/changesets/changesets
 - **Issues:** https://github.com/changesets/changesets/issues
